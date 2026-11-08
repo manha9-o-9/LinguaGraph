@@ -1,0 +1,51 @@
+@prefix lg:   <http://linguagraph.example.org/ontology#> .
+@prefix lgd:  <http://linguagraph.example.org/data/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://linguagraph.example.org/ontology> a owl:Ontology ;
+    rdfs:label "LinguaGraph starter ontology (Iteration 1)" .
+
+# ---------- Classes (T-Box) ----------
+lg:Languoid a owl:Class ; rdfs:label "Languoid" .
+lg:Family   a owl:Class ; rdfs:subClassOf lg:Languoid ; rdfs:label "Family" .
+lg:SubGroup a owl:Class ; rdfs:subClassOf lg:Languoid ; rdfs:label "Sub-group" .
+lg:Language a owl:Class ; rdfs:subClassOf lg:Languoid ; rdfs:label "Language" .
+lg:Dialect  a owl:Class ; rdfs:subClassOf lg:Languoid ; rdfs:label "Dialect" .
+lg:EndangermentStatus a owl:Class ; rdfs:label "Endangerment status" .
+lg:Macroarea a owl:Class ; rdfs:label "Macroarea" .
+lg:Country   a owl:Class ; rdfs:label "Country" .
+lg:TypologicalFeature a owl:Class ; rdfs:label "Typological feature" .
+lg:FeatureValue a owl:Class ; rdfs:label "Feature value" .
+lg:DataSource a owl:Class ; rdfs:label "Data source" .
+
+# ---------- Defined classes driven by hasStatus (reasoning-enabling) ----------
+lg:ThreatenedLanguage a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty lg:hasStatus ; owl:hasValue <http://linguagraph.example.org/data/status/Threatened> ] ; rdfs:subClassOf lg:AtRiskLanguage .
+lg:ShiftingLanguage   a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty lg:hasStatus ; owl:hasValue <http://linguagraph.example.org/data/status/Shifting> ] ; rdfs:subClassOf lg:AtRiskLanguage .
+lg:MoribundLanguage   a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty lg:hasStatus ; owl:hasValue <http://linguagraph.example.org/data/status/Moribund> ] ; rdfs:subClassOf lg:AtRiskLanguage .
+lg:NearlyExtinctLanguage a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty lg:hasStatus ; owl:hasValue <http://linguagraph.example.org/data/status/NearlyExtinct> ] ; rdfs:subClassOf lg:AtRiskLanguage .
+lg:ExtinctLanguage    a owl:Class ; owl:equivalentClass [ a owl:Restriction ; owl:onProperty lg:hasStatus ; owl:hasValue <http://linguagraph.example.org/data/status/Extinct> ] ; rdfs:subClassOf lg:Language .
+lg:AtRiskLanguage a owl:Class ; rdfs:subClassOf lg:Language ; rdfs:label "At-risk language (threatened to nearly extinct)" .
+
+# ---------- Object properties ----------
+lg:hasAncestor a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:domain lg:Languoid ; rdfs:range lg:Languoid ; rdfs:label "has ancestor" .
+lg:hasParent a owl:ObjectProperty ; rdfs:subPropertyOf lg:hasAncestor ;
+    rdfs:domain lg:Languoid ; rdfs:range lg:Languoid ; owl:inverseOf lg:hasChild ; rdfs:label "has parent" .
+lg:hasChild a owl:ObjectProperty ; rdfs:label "has child" .
+lg:hasStatus a owl:ObjectProperty ; rdfs:domain lg:Languoid ; rdfs:range lg:EndangermentStatus .
+lg:inMacroarea a owl:ObjectProperty ; rdfs:domain lg:Languoid ; rdfs:range lg:Macroarea .
+lg:spokenIn a owl:ObjectProperty ; rdfs:domain lg:Languoid ; rdfs:range lg:Country .
+lg:hasFeatureValue a owl:ObjectProperty ; rdfs:domain lg:Languoid ; rdfs:range lg:FeatureValue .
+lg:valueOfFeature a owl:ObjectProperty ; rdfs:domain lg:FeatureValue ; rdfs:range lg:TypologicalFeature .
+lg:derivedFrom a owl:ObjectProperty ; rdfs:range lg:DataSource .
+
+# ---------- Datatype properties ----------
+lg:glottocode a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain lg:Languoid ; rdfs:range xsd:string .
+lg:iso639Code a owl:DatatypeProperty ; rdfs:domain lg:Languoid ; rdfs:range xsd:string .
+lg:latitude   a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+lg:longitude  a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+lg:severityLevel a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain lg:EndangermentStatus ; rdfs:range xsd:integer .
+lg:countryCode a owl:DatatypeProperty ; rdfs:domain lg:Country ; rdfs:range xsd:string .

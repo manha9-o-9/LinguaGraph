@@ -1,0 +1,15 @@
+downloading glottolog_languages.csv
+downloading glottolog_values.csv
+downloading wals_languages.csv
+downloading wals_values.csv
+downloading wals_codes.csv
+downloading wals_parameters.csv
+loaded Glottolog: 27177 languoids; WALS: 3573 languages, 76475 values
+selected 3 families: 649 languoids ({'dialect': 420, 'language': 138, 'family': 91})
+languages without endangerment status: 0 of 138
+Pseudo_Family nodes kept as SubGroup: 1
+endangerment status given to dialect/family nodes in Glottolog, excluded (status modelled for languages only): 18
+Glottolog part: 6536 triples
+WALS languages matched to the subset by Glottocode: 91
+WALS part: 328 triples from 221 feature values
+TOTAL triples: 6864
