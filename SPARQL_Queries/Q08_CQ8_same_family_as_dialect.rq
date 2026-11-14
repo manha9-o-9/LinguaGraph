@@ -1,0 +1,13 @@
+# CQ8: Languages in the same family as the dialect Finnmarku Saami
+# Features: inference-dependent (hasAncestor), multi-hop
+# Needs inference: YES (keep "include inferred" on)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label WHERE {
+  ?d lg:glottocode "finn1320" ; lg:hasAncestor ?f .
+  ?f a lg:Family .
+  ?l a lg:Language ;
+     lg:hasAncestor ?f ;
+     rdfs:label ?label .
+}
+ORDER BY ?label

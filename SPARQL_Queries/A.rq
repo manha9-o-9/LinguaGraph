@@ -1,0 +1,5 @@
+PREFIX lg: <http://linguagraph.example.org/ontology#>
+SELECT ?class (COUNT(?x) AS ?n) WHERE {
+  VALUES ?class { lg:Family lg:SubGroup lg:Language lg:Dialect lg:Languoid }
+  ?x a ?class
+} GROUP BY ?class

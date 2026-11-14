@@ -1,0 +1,19 @@
+# CQ2: Languages with OV order (WALS 83A) in a different family from Turkish
+# Features: multi-hop across Glottolog + WALS, property path, FILTER
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?familyLabel ?value WHERE {
+  ?tr   lg:glottocode "nucl1301" ;
+        lg:hasFeatureValue ?fv ;
+        lg:hasParent* ?f1 .
+  ?fv   lg:valueOfFeature <http://linguagraph.example.org/data/feature/83A> ;
+        rdfs:label ?value .
+  ?f1   a lg:Family .
+  ?lang lg:hasFeatureValue ?fv ;
+        rdfs:label ?label ;
+        lg:hasParent* ?f2 .
+  ?f2   a lg:Family ; rdfs:label ?familyLabel .
+  FILTER(?f1 != ?f2)
+}
+ORDER BY ?familyLabel ?label

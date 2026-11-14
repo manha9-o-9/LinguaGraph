@@ -1,0 +1,18 @@
+# CQ13: Direct sub-groups of Athabaskan-Eyak-Tlingit with most nearly extinct or extinct languages
+# Features: aggregation, multi-hop, property path, ORDER BY / LIMIT
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?subgroupLabel (COUNT(DISTINCT ?l) AS ?nearlyExtinctOrExtinct) WHERE {
+  ?fam lg:glottocode "atha1245" .
+  ?sg  a lg:SubGroup ;
+       lg:hasParent+ ?fam ;
+       rdfs:label ?subgroupLabel .
+  ?l   a lg:Language ;
+       lg:hasParent ?sg ;
+       lg:hasStatus/lg:severityLevel ?sev .
+  FILTER(?sev >= 5)
+}
+GROUP BY ?subgroupLabel
+ORDER BY DESC(?nearlyExtinctOrExtinct) ?subgroupLabel
+LIMIT 5

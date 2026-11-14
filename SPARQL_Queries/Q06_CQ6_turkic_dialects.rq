@@ -1,0 +1,10 @@
+# CQ6: Dialects that belong to the Turkic family (never linked to it directly)
+# Features: inference-dependent (transitive hasAncestor), aggregation
+# Needs inference: YES (keep "include inferred" on)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (COUNT(DISTINCT ?d) AS ?dialects) WHERE {
+  ?t lg:glottocode "turk1311" .
+  ?d a lg:Dialect ;
+     lg:hasAncestor ?t .
+}

@@ -1,0 +1,17 @@
+# CQ3: Countries and macroarea of Saami languages that are moribund or worse
+# Features: multi-hop, property path, FILTER, OPTIONAL, aggregation (GROUP_CONCAT)
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?severity (GROUP_CONCAT(DISTINCT ?cc; separator=", ") AS ?countries) ?macroarea WHERE {
+  ?saami lg:glottocode "saam1281" .
+  ?lang  a lg:Language ;
+         lg:hasParent+ ?saami ;
+         rdfs:label ?label ;
+         lg:hasStatus/lg:severityLevel ?severity .
+  FILTER(?severity >= 4)
+  OPTIONAL { ?lang lg:spokenIn/lg:countryCode ?cc }
+  OPTIONAL { ?lang lg:inMacroarea/rdfs:label ?macroarea }
+}
+GROUP BY ?label ?severity ?macroarea
+ORDER BY DESC(?severity) ?label

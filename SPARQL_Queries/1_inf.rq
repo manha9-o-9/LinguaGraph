@@ -1,0 +1,7 @@
+PREFIX lg: <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?ancestorLabel
+WHERE {
+  ?d lg:glottocode "finn1320" ; lg:hasAncestor ?a .
+  ?a rdfs:label ?ancestorLabel
+}

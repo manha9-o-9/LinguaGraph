@@ -1,0 +1,18 @@
+familyLabel,status,sev,languages
+Athabaskan-Eyak-Tlingit,not endangered,1,1
+Athabaskan-Eyak-Tlingit,shifting,3,7
+Athabaskan-Eyak-Tlingit,moribund,4,9
+Athabaskan-Eyak-Tlingit,nearly extinct,5,14
+Athabaskan-Eyak-Tlingit,extinct,6,15
+Turkic,not endangered,1,14
+Turkic,threatened,2,9
+Turkic,shifting,3,10
+Turkic,moribund,4,2
+Turkic,nearly extinct,5,4
+Turkic,extinct,6,4
+Uralic,not endangered,1,4
+Uralic,threatened,2,4
+Uralic,shifting,3,16
+Uralic,moribund,4,9
+Uralic,nearly extinct,5,8
+Uralic,extinct,6,8

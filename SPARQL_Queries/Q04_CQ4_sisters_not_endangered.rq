@@ -1,0 +1,13 @@
+# CQ4: Sister languages of Gagauz that are not endangered
+# Features: basic graph pattern, multi-hop (child -> parent -> child), FILTER
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label WHERE {
+  ?g      lg:glottocode "gaga1249" ; lg:hasParent ?parent .
+  ?sister a lg:Language ;
+          lg:hasParent ?parent ;
+          rdfs:label ?label ;
+          lg:hasStatus/lg:severityLevel ?sev .
+  FILTER(?sister != ?g && ?sev = 1)
+}

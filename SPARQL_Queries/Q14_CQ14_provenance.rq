@@ -1,0 +1,11 @@
+# CQ14: Sources the Hungarian data comes from
+# Features: basic graph pattern (provenance)
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?sourceLabel ?sourceSite WHERE {
+  ?l lg:glottocode "hung1274" ;
+     lg:derivedFrom ?s .
+  ?s rdfs:label ?sourceLabel ;
+     rdfs:seeAlso ?sourceSite .
+}

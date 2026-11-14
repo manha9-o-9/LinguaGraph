@@ -1,0 +1,14 @@
+# CQ9: Number of languages per family at each endangerment level
+# Features: aggregation (GROUP BY, COUNT), property path
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?familyLabel ?status ?sev (COUNT(DISTINCT ?l) AS ?languages) WHERE {
+  ?f  a lg:Family ; rdfs:label ?familyLabel .
+  ?l  a lg:Language ;
+      lg:hasParent+ ?f ;
+      lg:hasStatus ?st .
+  ?st rdfs:label ?status ; lg:severityLevel ?sev .
+}
+GROUP BY ?familyLabel ?status ?sev
+ORDER BY ?familyLabel ?sev

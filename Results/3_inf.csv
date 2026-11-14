@@ -1,0 +1,5 @@
+type
+http://linguagraph.example.org/ontology#Languoid
+http://linguagraph.example.org/ontology#AtRiskLanguage
+http://linguagraph.example.org/ontology#Language
+http://linguagraph.example.org/ontology#ShiftingLanguage

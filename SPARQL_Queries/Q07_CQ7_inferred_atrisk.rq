@@ -1,0 +1,13 @@
+# CQ7: All languages inferred to be at-risk, with their family
+# Features: inference-dependent (defined classes via hasValue restrictions)
+# Needs inference: YES (keep "include inferred" on)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?status ?familyLabel WHERE {
+  ?l a lg:AtRiskLanguage ;
+     rdfs:label ?label ;
+     lg:hasStatus/rdfs:label ?status ;
+     lg:hasAncestor ?f .
+  ?f a lg:Family ; rdfs:label ?familyLabel .
+}
+ORDER BY ?familyLabel ?status ?label

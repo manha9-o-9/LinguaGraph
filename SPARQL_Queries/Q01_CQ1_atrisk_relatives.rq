@@ -1,0 +1,15 @@
+# CQ1: At-risk languages in the same family as North Saami
+# Features: multi-hop, inference-dependent (hasAncestor, AtRiskLanguage), FILTER
+# Needs inference: YES (keep "include inferred" on)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?status WHERE {
+  ?ns   lg:glottocode "nort2671" ; lg:hasAncestor ?fam .
+  ?fam  a lg:Family .
+  ?lang a lg:AtRiskLanguage ;
+        lg:hasAncestor ?fam ;
+        rdfs:label ?label ;
+        lg:hasStatus/rdfs:label ?status .
+  FILTER(?lang != ?ns)
+}
+ORDER BY ?status ?label

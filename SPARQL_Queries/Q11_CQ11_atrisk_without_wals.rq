@@ -1,0 +1,17 @@
+# CQ11: At-risk languages with no WALS feature data
+# Features: OPTIONAL + !BOUND, FILTER, property path
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label ?status ?familyLabel WHERE {
+  ?l  a lg:Language ;
+      rdfs:label ?label ;
+      lg:hasStatus ?st ;
+      lg:hasParent+ ?f .
+  ?st lg:severityLevel ?sev ; rdfs:label ?status .
+  ?f  a lg:Family ; rdfs:label ?familyLabel .
+  FILTER(?sev >= 2 && ?sev <= 5)
+  OPTIONAL { ?l lg:hasFeatureValue ?fv }
+  FILTER(!BOUND(?fv))
+}
+ORDER BY ?familyLabel ?label

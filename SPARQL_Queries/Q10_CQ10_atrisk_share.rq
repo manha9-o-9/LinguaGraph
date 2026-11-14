@@ -1,0 +1,18 @@
+# CQ10: Share of at-risk languages per family
+# Features: aggregation (SUM/COUNT, HAVING), FILTER logic in expression, ORDER BY
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?familyLabel
+       (SUM(IF(?sev >= 2 && ?sev <= 5, 1, 0)) AS ?atRisk)
+       (COUNT(DISTINCT ?l) AS ?total)
+       (ROUND(1000 * SUM(IF(?sev >= 2 && ?sev <= 5, 1, 0)) / COUNT(DISTINCT ?l)) / 10 AS ?percent)
+WHERE {
+  ?f a lg:Family ; rdfs:label ?familyLabel .
+  ?l a lg:Language ;
+     lg:hasParent+ ?f ;
+     lg:hasStatus/lg:severityLevel ?sev .
+}
+GROUP BY ?familyLabel
+HAVING (COUNT(DISTINCT ?l) >= 10)
+ORDER BY DESC(?percent)

@@ -1,0 +1,536 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://linguagraph.example.org/ontology#"
+     xml:base="http://linguagraph.example.org/ontology"
+     xmlns:lg="http://linguagraph.example.org/ontology#"
+     xmlns:lgd="http://linguagraph.example.org/data/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://linguagraph.example.org/ontology">
+        <rdfs:label>LinguaGraph starter ontology (Iteration 1)</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#derivedFrom -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#derivedFrom">
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#DataSource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasAncestor -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasAncestor">
+        <owl:inverseOf rdf:resource="http://linguagraph.example.org/ontology#hasDescendant"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>has ancestor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasChild -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasChild">
+        <owl:inverseOf rdf:resource="http://linguagraph.example.org/ontology#hasParent"/>
+        <rdfs:label>has child</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasDescendant -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasDescendant"/>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasFeatureValue -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasFeatureValue">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#FeatureValue"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasParent -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasParent">
+        <rdfs:subPropertyOf rdf:resource="http://linguagraph.example.org/ontology#hasAncestor"/>
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>has parent</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#hasStatus -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#hasStatus">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#EndangermentStatus"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#inMacroarea -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#inMacroarea">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#Macroarea"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#sisterOf -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#sisterOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#spokenIn -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#spokenIn">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#Country"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#valueOfFeature -->
+
+    <owl:ObjectProperty rdf:about="http://linguagraph.example.org/ontology#valueOfFeature">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#FeatureValue"/>
+        <rdfs:range rdf:resource="http://linguagraph.example.org/ontology#TypologicalFeature"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#countryCode -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#countryCode">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Country"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#glottocode -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#glottocode">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#iso639Code -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#iso639Code">
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#latitude -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#latitude">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#longitude -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#longitude">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#severityLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://linguagraph.example.org/ontology#severityLevel">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://linguagraph.example.org/ontology#EndangermentStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#AtRiskLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#AtRiskLanguage">
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Language"/>
+        <rdfs:label>At-risk language (threatened to nearly extinct)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Country -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Country">
+        <rdfs:label>Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#DataSource -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#DataSource">
+        <rdfs:label>Data source</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Dialect -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Dialect">
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>Dialect</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#EndangermentStatus -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#EndangermentStatus">
+        <rdfs:label>Endangerment status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#ExtinctLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#ExtinctLanguage">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://linguagraph.example.org/ontology#hasStatus"/>
+                <owl:hasValue rdf:resource="http://linguagraph.example.org/data/status/Extinct"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Language"/>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Family -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Family">
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>Family</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#FeatureValue -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#FeatureValue">
+        <rdfs:label>Feature value</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Language -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Language">
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>Language</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Languoid -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Languoid">
+        <rdfs:label>Languoid</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#Macroarea -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#Macroarea">
+        <rdfs:label>Macroarea</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#MoribundLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#MoribundLanguage">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://linguagraph.example.org/ontology#hasStatus"/>
+                <owl:hasValue rdf:resource="http://linguagraph.example.org/data/status/Moribund"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#AtRiskLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#NearlyExtinctLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#NearlyExtinctLanguage">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://linguagraph.example.org/ontology#hasStatus"/>
+                <owl:hasValue rdf:resource="http://linguagraph.example.org/data/status/NearlyExtinct"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#AtRiskLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#ShiftingLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#ShiftingLanguage">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://linguagraph.example.org/ontology#hasStatus"/>
+                <owl:hasValue rdf:resource="http://linguagraph.example.org/data/status/Shifting"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#AtRiskLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#SubGroup -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#SubGroup">
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#Languoid"/>
+        <rdfs:label>Sub-group</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#ThreatenedLanguage -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#ThreatenedLanguage">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://linguagraph.example.org/ontology#hasStatus"/>
+                <owl:hasValue rdf:resource="http://linguagraph.example.org/data/status/Threatened"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://linguagraph.example.org/ontology#AtRiskLanguage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://linguagraph.example.org/ontology#TypologicalFeature -->
+
+    <owl:Class rdf:about="http://linguagraph.example.org/ontology#TypologicalFeature">
+        <rdfs:label>Typological feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://linguagraph.example.org/data/status/Extinct -->
+
+    <owl:NamedIndividual rdf:about="http://linguagraph.example.org/data/status/Extinct"/>
+    
+
+
+    <!-- http://linguagraph.example.org/data/status/Moribund -->
+
+    <owl:NamedIndividual rdf:about="http://linguagraph.example.org/data/status/Moribund"/>
+    
+
+
+    <!-- http://linguagraph.example.org/data/status/NearlyExtinct -->
+
+    <owl:NamedIndividual rdf:about="http://linguagraph.example.org/data/status/NearlyExtinct"/>
+    
+
+
+    <!-- http://linguagraph.example.org/data/status/Shifting -->
+
+    <owl:NamedIndividual rdf:about="http://linguagraph.example.org/data/status/Shifting"/>
+    
+
+
+    <!-- http://linguagraph.example.org/data/status/Threatened -->
+
+    <owl:NamedIndividual rdf:about="http://linguagraph.example.org/data/status/Threatened"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://linguagraph.example.org/ontology#Dialect"/>
+            <rdf:Description rdf:about="http://linguagraph.example.org/ontology#Family"/>
+            <rdf:Description rdf:about="http://linguagraph.example.org/ontology#Language"/>
+            <rdf:Description rdf:about="http://linguagraph.example.org/ontology#SubGroup"/>
+        </owl:members>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="x">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="y">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://linguagraph.example.org/ontology#hasParent"/>
+                        <swrl:argument1 rdf:resource="x"/>
+                        <swrl:argument2 rdf:resource="p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://linguagraph.example.org/ontology#hasParent"/>
+                                <swrl:argument1 rdf:resource="y"/>
+                                <swrl:argument2 rdf:resource="p"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                        <swrl:argument1 rdf:resource="x"/>
+                                        <swrl:argument2 rdf:resource="y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://linguagraph.example.org/ontology#sisterOf"/>
+                        <swrl:argument1 rdf:resource="x"/>
+                        <swrl:argument2 rdf:resource="y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

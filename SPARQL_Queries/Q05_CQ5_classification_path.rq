@@ -1,0 +1,13 @@
+# CQ5: Classification path from North Saami up to its family
+# Features: property path (hasParent*), OPTIONAL, aggregation
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?label (COUNT(?up) AS ?depth) WHERE {
+  ?l lg:glottocode "nort2671" ;
+     lg:hasParent* ?a .
+  ?a rdfs:label ?label .
+  OPTIONAL { ?a lg:hasParent+ ?up }
+}
+GROUP BY ?a ?label
+ORDER BY DESC(?depth)

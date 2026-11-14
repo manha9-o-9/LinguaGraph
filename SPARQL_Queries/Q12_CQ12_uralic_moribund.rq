@@ -1,0 +1,15 @@
+# CQ12: Exact number of moribund Uralic languages
+# Features: aggregation (COUNT, GROUP_CONCAT), property path, FILTER
+# Needs inference: no (works on explicit data)
+PREFIX lg:   <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT (COUNT(DISTINCT ?l) AS ?moribund)
+       (GROUP_CONCAT(DISTINCT ?label; separator="; ") AS ?languages) WHERE {
+  ?f  lg:glottocode "ural1272" .
+  ?l  a lg:Language ;
+      lg:hasParent+ ?f ;
+      rdfs:label ?label ;
+      lg:hasStatus ?st .
+  ?st lg:severityLevel ?sev .
+  FILTER(?sev = 4)
+}

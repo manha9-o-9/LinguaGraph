@@ -1,0 +1,7 @@
+PREFIX lg: <http://linguagraph.example.org/ontology#>
+SELECT ?type
+FROM <http://www.ontotext.com/explicit>
+WHERE {
+  ?l lg:glottocode "nort2671" ; a ?type .
+  FILTER(CONTAINS(STR(?type), "ontology#"))
+}

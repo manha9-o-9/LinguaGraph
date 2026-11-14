@@ -1,0 +1,8 @@
+PREFIX lg: <http://linguagraph.example.org/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?childLabel
+FROM <http://www.ontotext.com/explicit>
+WHERE {
+  ?p lg:glottocode "saam1281" ; lg:hasChild ?c .
+  ?c rdfs:label ?childLabel
+}
