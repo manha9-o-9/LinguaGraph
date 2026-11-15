@@ -6,7 +6,7 @@
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <http://linguagraph.example.org/ontology> .
+@base <http://linguagraph.example.org/ontology#> .
 
 <http://linguagraph.example.org/ontology> rdf:type owl:Ontology ;
                                            rdfs:label "LinguaGraph starter ontology (Iteration 1)" .
@@ -44,7 +44,9 @@ lg:hasChild rdf:type owl:ObjectProperty ;
 
 
 ###  http://linguagraph.example.org/ontology#hasDescendant
-lg:hasDescendant rdf:type owl:ObjectProperty .
+lg:hasDescendant rdf:type owl:ObjectProperty ;
+                 rdfs:domain lg:Languoid ;
+                 rdfs:range lg:Languoid .
 
 
 ###  http://linguagraph.example.org/ontology#hasFeatureValue
@@ -56,13 +58,15 @@ lg:hasFeatureValue rdf:type owl:ObjectProperty ;
 ###  http://linguagraph.example.org/ontology#hasParent
 lg:hasParent rdf:type owl:ObjectProperty ;
              rdfs:subPropertyOf lg:hasAncestor ;
+             rdf:type owl:FunctionalProperty ;
              rdfs:domain lg:Languoid ;
              rdfs:range lg:Languoid ;
              rdfs:label "has parent" .
 
 
 ###  http://linguagraph.example.org/ontology#hasStatus
-lg:hasStatus rdf:type owl:ObjectProperty ;
+lg:hasStatus rdf:type owl:ObjectProperty ,
+                      owl:FunctionalProperty ;
              rdfs:domain lg:Languoid ;
              rdfs:range lg:EndangermentStatus .
 
@@ -88,6 +92,10 @@ lg:spokenIn rdf:type owl:ObjectProperty ;
 lg:valueOfFeature rdf:type owl:ObjectProperty ;
                   rdfs:domain lg:FeatureValue ;
                   rdfs:range lg:TypologicalFeature .
+
+
+###  http://www.w3.org/2002/07/owl#topObjectProperty
+owl:topObjectProperty rdfs:subPropertyOf lg:derivedFrom .
 
 
 #################################################################
@@ -285,11 +293,11 @@ lg:TypologicalFeature rdf:type owl:Class ;
 #    Rules
 #################################################################
 
-<x> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+<http://linguagraph.example.org/x> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
 
-<p> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+<http://linguagraph.example.org/p> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
 
-<y> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+<http://linguagraph.example.org/y> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
 
 [ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
    rdfs:comment "" ;
@@ -298,19 +306,19 @@ lg:TypologicalFeature rdf:type owl:Class ;
    <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> lg:hasParent ;
-                                                       <http://www.w3.org/2003/11/swrl#argument1> <x> ;
-                                                       <http://www.w3.org/2003/11/swrl#argument2> <p>
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://linguagraph.example.org/x> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://linguagraph.example.org/p>
                                                      ] ;
                                            rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
                                                       rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
                                                                   <http://www.w3.org/2003/11/swrl#propertyPredicate> lg:hasParent ;
-                                                                  <http://www.w3.org/2003/11/swrl#argument1> <y> ;
-                                                                  <http://www.w3.org/2003/11/swrl#argument2> <p>
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://linguagraph.example.org/y> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <http://linguagraph.example.org/p>
                                                                 ] ;
                                                       rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
                                                                  rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom> ;
-                                                                             <http://www.w3.org/2003/11/swrl#argument1> <x> ;
-                                                                             <http://www.w3.org/2003/11/swrl#argument2> <y>
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> <http://linguagraph.example.org/x> ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> <http://linguagraph.example.org/y>
                                                                            ] ;
                                                                  rdf:rest rdf:nil
                                                                ]
@@ -319,8 +327,8 @@ lg:TypologicalFeature rdf:type owl:Class ;
    <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> lg:sisterOf ;
-                                                       <http://www.w3.org/2003/11/swrl#argument1> <x> ;
-                                                       <http://www.w3.org/2003/11/swrl#argument2> <y>
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://linguagraph.example.org/x> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> <http://linguagraph.example.org/y>
                                                      ] ;
                                            rdf:rest rdf:nil
                                          ]

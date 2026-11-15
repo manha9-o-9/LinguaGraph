@@ -1,0 +1,481 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://linguagraph.example.org/ontology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://linguagraph.example.org/ontology">
+    <Prefix name="" IRI="http://linguagraph.example.org/ontology#"/>
+    <Prefix name="lg" IRI="http://linguagraph.example.org/ontology#"/>
+    <Prefix name="lgd" IRI="http://linguagraph.example.org/data/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal>LinguaGraph starter ontology (Iteration 1)</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#AtRiskLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Country"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DataSource"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dialect"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EndangermentStatus"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExtinctLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Family"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FeatureValue"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Language"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Languoid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Macroarea"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MoribundLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#NearlyExtinctLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ShiftingLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SubGroup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ThreatenedLanguage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TypologicalFeature"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#derivedFrom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAncestor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasChild"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasDescendant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFeatureValue"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasParent"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStatus"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#inMacroarea"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#sisterOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#spokenIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#valueOfFeature"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#countryCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#glottocode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#iso639Code"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#latitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#longitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#severityLevel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://linguagraph.example.org/data/status/Extinct"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://linguagraph.example.org/data/status/Moribund"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://linguagraph.example.org/data/status/NearlyExtinct"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://linguagraph.example.org/data/status/Shifting"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://linguagraph.example.org/data/status/Threatened"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#ExtinctLanguage"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#hasStatus"/>
+            <NamedIndividual IRI="http://linguagraph.example.org/data/status/Extinct"/>
+        </ObjectHasValue>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#MoribundLanguage"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#hasStatus"/>
+            <NamedIndividual IRI="http://linguagraph.example.org/data/status/Moribund"/>
+        </ObjectHasValue>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#NearlyExtinctLanguage"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#hasStatus"/>
+            <NamedIndividual IRI="http://linguagraph.example.org/data/status/NearlyExtinct"/>
+        </ObjectHasValue>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#ShiftingLanguage"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#hasStatus"/>
+            <NamedIndividual IRI="http://linguagraph.example.org/data/status/Shifting"/>
+        </ObjectHasValue>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#ThreatenedLanguage"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="#hasStatus"/>
+            <NamedIndividual IRI="http://linguagraph.example.org/data/status/Threatened"/>
+        </ObjectHasValue>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AtRiskLanguage"/>
+        <Class IRI="#Language"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Dialect"/>
+        <Class IRI="#Languoid"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExtinctLanguage"/>
+        <Class IRI="#Language"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Family"/>
+        <Class IRI="#Languoid"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Language"/>
+        <Class IRI="#Languoid"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MoribundLanguage"/>
+        <Class IRI="#AtRiskLanguage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NearlyExtinctLanguage"/>
+        <Class IRI="#AtRiskLanguage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ShiftingLanguage"/>
+        <Class IRI="#AtRiskLanguage"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SubGroup"/>
+        <Class IRI="#Languoid"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ThreatenedLanguage"/>
+        <Class IRI="#AtRiskLanguage"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Dialect"/>
+        <Class IRI="#Family"/>
+        <Class IRI="#Language"/>
+        <Class IRI="#SubGroup"/>
+    </DisjointClasses>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#hasParent"/>
+        <ObjectProperty IRI="#hasAncestor"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+        <ObjectProperty IRI="#derivedFrom"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasAncestor"/>
+        <ObjectProperty IRI="#hasDescendant"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasChild"/>
+        <ObjectProperty IRI="#hasParent"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasParent"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#hasStatus"/>
+    </FunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#sisterOf"/>
+    </SymmetricObjectProperty>
+    <TransitiveObjectProperty>
+        <ObjectProperty IRI="#hasAncestor"/>
+    </TransitiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAncestor"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasDescendant"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFeatureValue"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasParent"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStatus"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#inMacroarea"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#spokenIn"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#valueOfFeature"/>
+        <Class IRI="#FeatureValue"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#derivedFrom"/>
+        <Class IRI="#DataSource"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAncestor"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasDescendant"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFeatureValue"/>
+        <Class IRI="#FeatureValue"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasParent"/>
+        <Class IRI="#Languoid"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStatus"/>
+        <Class IRI="#EndangermentStatus"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#inMacroarea"/>
+        <Class IRI="#Macroarea"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#spokenIn"/>
+        <Class IRI="#Country"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#valueOfFeature"/>
+        <Class IRI="#TypologicalFeature"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#glottocode"/>
+    </FunctionalDataProperty>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#severityLevel"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#countryCode"/>
+        <Class IRI="#Country"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#glottocode"/>
+        <Class IRI="#Languoid"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#iso639Code"/>
+        <Class IRI="#Languoid"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#severityLevel"/>
+        <Class IRI="#EndangermentStatus"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#countryCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#glottocode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#iso639Code"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#latitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#longitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#severityLevel"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>S1</Literal>
+        </Annotation>
+        <Body>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasParent"/>
+                <Variable IRI="http://linguagraph.example.org/x"/>
+                <Variable IRI="http://linguagraph.example.org/p"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#hasParent"/>
+                <Variable IRI="http://linguagraph.example.org/y"/>
+                <Variable IRI="http://linguagraph.example.org/p"/>
+            </ObjectPropertyAtom>
+            <DifferentIndividualsAtom>
+                <Variable IRI="http://linguagraph.example.org/x"/>
+                <Variable IRI="http://linguagraph.example.org/y"/>
+            </DifferentIndividualsAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#sisterOf"/>
+                <Variable IRI="http://linguagraph.example.org/x"/>
+                <Variable IRI="http://linguagraph.example.org/y"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AtRiskLanguage</IRI>
+        <Literal>At-risk language (threatened to nearly extinct)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Country</IRI>
+        <Literal>Country</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DataSource</IRI>
+        <Literal>Data source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dialect</IRI>
+        <Literal>Dialect</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EndangermentStatus</IRI>
+        <Literal>Endangerment status</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Family</IRI>
+        <Literal>Family</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FeatureValue</IRI>
+        <Literal>Feature value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Language</IRI>
+        <Literal>Language</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Languoid</IRI>
+        <Literal>Languoid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Macroarea</IRI>
+        <Literal>Macroarea</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SubGroup</IRI>
+        <Literal>Sub-group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TypologicalFeature</IRI>
+        <Literal>Typological feature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasAncestor</IRI>
+        <Literal>has ancestor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasChild</IRI>
+        <Literal>has child</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#hasParent</IRI>
+        <Literal>has parent</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
