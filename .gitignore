@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Office temporary files
+~$*
+*.tmp
