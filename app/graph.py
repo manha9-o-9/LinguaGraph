@@ -113,10 +113,24 @@ def find_name(text, name):
     return positions
 
 
+def use_graph_spelling(text, names):
+    """Accept "northern saami" for "north saami" (also southern, eastern and western).
+
+    A phrase is only changed when the graph has no name with the longer spelling.
+    """
+    for direction in ["north", "south", "east", "west"]:
+        for name in names:
+            if name.startswith(direction + " "):
+                longer = direction + "ern " + name[len(direction) + 1:]
+                if longer not in names:
+                    text = text.replace(longer, name)
+    return text
+
+
 def find_entities(question):
     """Entities named in the question, in the order they appear."""
-    text = normalise(question)
     names = all_entities()
+    text = use_graph_spelling(normalise(question), names)
     matches = []  # (position, name)
 
     # try long names first, so "north saami" is found before "saami"

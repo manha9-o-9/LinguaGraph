@@ -1,0 +1,48 @@
+﻿question,expected,answer,verdict,method,query
+How many threatened Turkic languages are there?,9,9,PASS,reasoner,
+Which Uralic languages are extinct?,Akkala Saami; Liv; Kamas-Koibal; Mator-Taigi-Karagas; Kemi Saami; Old Hungarian; Southern Khanty; Southern Mansi,"The extinct Uralic languages are:
+
+- Akkala Saami  
+- Kamas‑Koibal  
+- Kemi Saami  
+- Liv  
+- Mator‑Taigi‑Karagas  
+- Old Hungarian  
+- Southern Khanty  
+- Southern Mansi",PASS,reasoner,
+What is the order of object and verb in Turkish?,OV,The order of object and verb in Turkish is **OV**.,PASS,query,"SELECT ?order WHERE {
+  <http://linguagraph.example.org/data/languoid/nucl1301> lg:hasFeatureValue ?val .
+  ?val lg:valueOfFeature <http://linguagraph.example.org/data/feature/83A> .
+  ?val rdfs:label ?order .
+}"
+Which family does Navajo belong to?,Athabaskan-Eyak-Tlingit,Athabaskan‑Eyak‑Tlingit family.,PASS,reasoner,
+What is the ISO code of Estonian?,ekk,The ISO code of Estonian is **ekk**.,PASS,facts,
+Which languages are spoken in Finland?,Finnish; Meänkieli; Inari Saami; Kemi Saami; Kven Finnish; Livvi; Karelian; Skolt Saami; North Saami; Tatar,"Finnish, Meänkieli, Inari Saami, Kemi Saami, Kven Finnish, Livvi, Karelian, Skolt Saami, North Saami, Tatar.",PASS,query,"SELECT DISTINCT ?languageLabel WHERE {
+  ?lang a lg:Language .
+  ?lang lg:spokenIn ?country .
+  ?country lg:countryCode ""FI"" .
+  ?lang rdfs:label ?languageLabel .
+}"
+In which countries is Hungarian spoken?,HU; UA; RO; AT; HR; RS; SI; SK,"Hungarian is spoken in Austria, Croatia, Hungary, Romania, Serbia, Slovenia, Slovakia, and Ukraine.",CHECK,query,"SELECT ?countryName WHERE {
+  <http://linguagraph.example.org/data/languoid/hung1274> a lg:Language ;
+                                                   lg:spokenIn ?country .
+  ?country rdfs:label ?countryName .
+}"
+Is Finnish endangered?,not endangered,"No, Finnish is not endangered.",PASS,reasoner,
+How many dialects does North Saami have?,7,7,PASS,reasoner,
+How are Turkish and Gagauz related?,West Oghuz,Turkish and Gagauz are related because they both descend from the West Oghuz ancestor.,PASS,reasoner,
+Is Northern Saami at risk?,shifting,"Yes, Northern Saami is at risk.",CHECK,reasoner,
+How many dialects does Hungarian have?,10,Hungarian has 10 dialects.,PASS,reasoner,
+Is Southern Estonian at risk?,shifting,"Yes, Southern (South) Estonian is at risk.",CHECK,reasoner,
+How many speakers does Navajo have?,Not enough information in the graph.,Not enough information in the graph.,PASS,facts,
+Who wrote the first grammar of Finnish?,Not enough information in the graph.,Not enough information in the graph.,PASS,facts,
+When did Akkala Saami become extinct?,Not enough information in the graph.,Not enough information in the graph.,PASS,reasoner,
+Is Japanese at risk?,Not enough information in the graph.,Not enough information in the graph.,PASS,query,"SELECT ?languageLabel ?severity WHERE {
+  ?language a lg:Language ;
+            rdfs:label ?languageLabel .
+  FILTER(?languageLabel = ""Japanese"")
+  ?language lg:hasStatus ?status .
+  ?status lg:severityLevel ?severity .
+  FILTER(?severity >= 2 && ?severity <= 5)
+}"
+What is the weather in Norway today?,Not enough information in the graph.,Not enough information in the graph.,PASS,facts,
