@@ -223,10 +223,6 @@
         <ObjectProperty IRI="#hasParent"/>
         <ObjectProperty IRI="#hasAncestor"/>
     </SubObjectPropertyOf>
-    <SubObjectPropertyOf>
-        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
-        <ObjectProperty IRI="#derivedFrom"/>
-    </SubObjectPropertyOf>
     <InverseObjectProperties>
         <ObjectProperty IRI="#hasAncestor"/>
         <ObjectProperty IRI="#hasDescendant"/>
