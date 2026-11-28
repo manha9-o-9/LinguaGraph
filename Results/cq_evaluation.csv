@@ -1,0 +1,98 @@
+﻿cq,type,question,expected_answer,llm_only_answer,kg_grounded_answer,expected_mentioned_A,expected_mentioned_B,correct_A,correct_B,evidence_available_A,evidence_available_B,unsupported_claims_A,unsupported_claims_B,method_B,did_grounding_help,scorer,marked_by
+CQ1,Multi-hop + inference,Which other at-risk languages belong to the same family as North Saami?,Central Mansi; Forest Enets; Ingrian; Kildin Saami; Kven Finnish; Meänkieli; Nganasan; Ter Saami; Veps; Ludian; Pite Saami; Skolt Saami; Surgut Khanty; Tundra Enets; Ume Saami; Vach-Vasjugan; Votic; Erzya; Forest Nenets; Inari Saami; Karelian; Kazym-Berezover-Suryskarer Khanty; Komi-Yazva; Livvi; Lule Saami; Northern Mansi; Obdorsk Khanty; Selkup; South Estonian; South Saami; Tundra Nenets; Udmurt; Eastern Mari; Komi-Permyak; Komi-Zyrian; Western Mari,"North Saami is a member of the Sami branch of the Uralic language family. Other Sami languages that are also considered at‑risk or endangered include:
+
+- **Inari Sámi** (Finland)  
+- **Skolt Sámi** (Finland/Russia)  
+- **Kildin Sámi** (Russia)  
+- **Pite Sámi** (Sweden)  
+- **Lule Sámi** (Sweden/Norway)  
+- **Southern Sámi** (Norway/Sweden)  
+
+These languages, like North Saami, have small speaker populations and are classified as vulnerable, endangered, or critically endangered.","Central Mansi, Eastern Mari, Erzya, Forest Enets, Forest Nenets, Inari Saami, Ingrian, Karelian, Kazym‑Berezover‑Suryskarer Khanty, Kildin Saami, Komi‑Permyak, Komi‑Yazva, Komi‑Zyrian, Kven Finnish, Livvi, Ludian, Lule Saami, Meänkieli, Nganasan, Northern Mansi, Obdorsk Khanty, Pite Saami, Selkup, Skolt Saami, South Estonian, South Saami, Surgut Khanty, Ter Saami, Tundra Enets, Tundra Nenets, Udmurt, Ume Saami, Vach‑Vasjugan, Veps, Votic, Western Mari.",0 of 36,36 of 36,No,Yes,No,Yes,Speaker population size and labels such as 'vulnerable' and 'critically endangered' are not in the graph. Country lists for Inari and Skolt Saami are incomplete.,None found,reasoner,Yes. B listed all 36 expected languages; A named 6 of them.,Manha,Checked by Manha
+CQ2,Multi-hop (Glottolog + WALS),"Which languages with Object-Verb order (WALS 83A = OV), like Turkish, belong to a different family from Turkish?",Chipewyan; Koyukon; Navajo; Sarsi; Slave; Tanacross; Tlingit; Western Apache; Eastern Mari; Enets; Kamas-Koibal; Kazym-Berezover-Suryskarer Khanty; Komi-Permyak; Nganasan; Northern Mansi; Selkup; Tundra Nenets; Udmurt,"Here are some well‑known OV (Object‑Verb) languages that are **not** members of the Turkic family:
+
+| Language | Family (or isolate) |
+|----------|----------------------|
+| Japanese | Japonic |
+| Korean   | Koreanic |
+| Basque   | Language isolate |
+| Hindi, Urdu, Bengali, Marathi, etc. | Indo‑European (Indo‑Aryan) |
+| Persian (Farsi), Kurdish | Indo‑European (Indo‑Iranian) |
+| Tamil, Telugu, Malayalam, Kannada | Dravidian |
+| Hungarian | Uralic (Finno‑Ugric) |
+| Finnish (in many clauses) | Uralic (Finno‑Ugric) |
+| Burmese (Myanmar) | Sino‑Tibetan |
+| Quechua (e.g., Southern Quechua) | Quechuan |
+| Nahuatl (Classical) | Uto‑Aztecan (part of Uto‑Aztecan family) |
+| Maya languages (e.g., Yucatec Maya) | Mayan |
+
+All of these languages exhibit a predominant Object‑Verb (often SOV) word order in the WALS 83A classification, yet they belong to language families that are unrelated to Turkic.","The languages that have Object‑Verb order (WALS 83A = OV) and belong to families other than Turkish’s Turkic family are:
+
+- Kazym‑Berezover‑Suryskarer Khanty (Uralic)  
+- Udmurt (Uralic)  
+- Tundra Nenets (Uralic)  
+- Eastern Mari (Uralic)  
+- Kamas‑Koibal (Uralic)  
+- Nganasan (Uralic)  
+- Komi‑Permyak (Uralic)  
+- Northern Mansi (Uralic)  
+- Selkup (Uralic)  
+
+- Koyukon (Athabaskan‑Eyak‑Tlingit)  
+- Chipewyan (Athabaskan‑Eyak‑Tlingit)  
+- Navajo (Athabaskan‑Eyak‑Tlingit)  
+- Sarsi (Athabaskan‑Eyak‑Tlingit)  
+- Tlingit (Athabaskan‑Eyak‑Tlingit)  
+- Tanacross (Athabaskan‑Eyak‑Tlingit)  
+- Western Apache (Athabaskan‑Eyak‑Tlingit)",0 of 18,16 of 18,No,No,No,Yes,Says Hungarian and Finnish are OV; the graph records VO. Also lists many languages outside the graph's three families.,None found. Incomplete: Enets and Slave are missing.,generated SPARQL,"Yes, partly. B gave 16 of 18 expected, A gave none of them. Enets and Slave are typed as sub-groups in the graph and the generated query asked only for languages.",Manha,Checked by Manha
+CQ3,Multi-hop,In which countries and macroareas are the Saami languages with status moribund or worse spoken?,"Akkala Saami (RU; Eurasia); Kemi Saami (FI; Eurasia); Pite Saami (NO, SE; Eurasia); Skolt Saami (RU, FI, NO; Eurasia); Ume Saami (SE; Eurasia); Kildin Saami (RU; Eurasia); Ter Saami (RU; Eurasia)","**Countries (and their broader macro‑areas) where Saami varieties that are *moribund* or worse are found**
+
+| Country / Macro‑area | Saami language(s) – status |
+|----------------------|----------------------------|
+| **Sweden** (Scandinavia / Fennoscandia) | **Pite Saami** – moribund (≈ 25 speakers)  <br> **Ume Saami** – extinct (last speakers died early 20th c.) |
+| **Finland** (Fennoscandia) | **Kemi Saami** – extinct (last speakers died 1900s) |
+| **Russia** (European Russia – Kola Peninsula, Arctic Europe) | **Ter Saami** – moribund (≈ 2–3 speakers)  <br> **Akkala Saami** – extinct (last speakers died 1990s) |
+
+*No Saami language that is moribund or extinct is currently spoken in Norway; the Saami varieties there (e.g., Northern, Lule, Southern) are still spoken, though many are endangered.*","The Saami languages whose status is **moribund, nearly extinct, or extinct** are spoken in the following countries, all within the **Eurasia** macro‑area:
+
+- **Russia (RU)**
+- **Finland (FI)**
+- **Sweden (SE)**
+- **Norway (NO)**
+
+All of these languages belong to the macroarea **Eurasia**.",5 of 7,0 of 7,No,Yes,No,Yes,Contradicts the graph: Pite Saami called moribund and Ume Saami extinct (both are nearly extinct); says no such Saami language is spoken in Norway (Skolt and Pite are). Speaker numbers and dates are not in the graph.,None found,reasoner,Yes. B gave all four countries and the macroarea; A omitted Norway.,Manha,Checked by Manha
+CQ5,"Multi-hop, property path",What is the full classification path from North Saami to its top-level family?,North Saami; Central Western Saami; Western Saami; Saami; Uralic,North Sámi → Western Sámi → Sámi → Finno‑Ugric → **Uralic**.,North Saami → Central Western Saami → Western Saami → Saami → Uralic.,1 of 5,5 of 5,No,Yes,No,Yes,Adds a Finno-Ugric level that is not in the graph and omits Central Western Saami.,None found,reasoner,Yes. B gave the exact path.,Manha,Checked by Manha
+CQ6,Inference,"Which dialects belong to the Turkic family, even though each is linked only to its parent?",200 dialects: Afshari; Afsharic; Airym; Alabugat Tatar; Altai-Kizi; Anatolian Turkish; Anatri; Anauli; Astrakhan Tatar; Aynallu; Baharlu; Baku; Balkar; Baraba Tatar; Bayat; Beltir; Black Nogai; Borcala; Bulgar Gagauz; Burzhan; Buynak; Cawdur; Central Azerbaijani; Central Crimean; Central Nogai; Central Tatar; Central Tuvin; Central Uyghur; Chelkan; Chibi; Chumar-Ashnu; Coastal Crimean Tatar; Cuman; Cypriot Turkish; Danubian; Dara-Gaz; Derbend Azerbaijani; Dinler; Dukha; East-Central Ejnu; Eastern Azerbaijani; Eastern Karaim; Edirne; Esari; Eskisehir; Fuyu Kirghiz; Gajol; Galugah; Ganja; Gaziantep; Gerlovo Turks; Goklen; Halych Karaim; Ili; Jiezi; Kacha; Kacha-Iyus; Kalmak Tatar; Kamassian (Turkic); Karachay; Karagash; Karamanli; Karapapak; Kars; Kashgar-Atush; Kashkay; Kasimov; Kazan Tatar; Ketsik; Khaikent; Khasarli; Khasavyurt; Khotan; Kirkuk; Kondoma Shor; Kucha; Kumandin; Kuvakan; Kyzyl; Kyzyl-Melet; Kyzylbash; Küärik; Langar; Lenkaran; Lopnor; Lotf-Abad; Lutsk Karaim; Maritime Gagauzi; Melet Middle Chulym; Mengda; Moghal; Moqaddam; Mrassa; Nafar; Nakhchivan; Nerezim; Nokhurli; North Khorasan Turkic; Northeast Khorasan Turkic; Northeastern Karakalpak; Northeastern Kazakh; Northeastern Tuvin; Northern Azerbaijani; Northern Khalaj; Northern Kirghiz; Northwest Khorasan Turkic; Northwestern Karaim; Nukha; Old Iyus; Old Uyghur; Ordubad; Orkhon Turkic; Ottoman Turkish; Pishagchi; Qabala; Qajar; Qaragozlu; Qarakhanid; Qazakh; Qazwin Turkic; Qinghai-Gansu Salar; Qomul; Quba (Turkic); Qyzylbash; Razgrad; Runiform Old Turkic; Sagai; Sagay-Beltir; Sagay-Kacha; Salyan; Salyr; Saryq; Shahsavani; Shamakhi; Shusha; Solayman-Abad Turkic; Sonqor; South Khorasan Turkic; Southeast Khorasan Turkic; Southeastern Karakalpak; Southern Azerbaijani; Southern Kazakh; Southern Khalaj; Southern Kirghiz; Southern Tuvin; Southwestern Karaim; Soyot; Steppe Crimean Tatar; Surguch; Syrian Turkmen Turkish; Tabriz; Talas Turkic; Tara (Turkic); Tarim; Tarim-Moghal-Kucha; Tashtyr; Teke; Telengit (Kosh-Agach and Ulagan); Teleut; Teleut-Kalmak; Tepter Tatar; Terekeme; Tevriz; Tobol; Tobol-Irtysh Tatar; Todja; Tofa; Tomsk Tatar; Tozluk Turks; Tuba-Kizi; Tuha; Turfan; Tutal Middle Chulym; Tyumen; Ural Tatar; Urfa; Urumqi; Viryal; West Ejnu; West Quchani; West Tatar; Western Azerbaijani; Western Karaim; Western Kazakh; Western Tuvin; White Nogai; Xakass Shor; Xinjiang Salar; Yatsi; Yenisei Runiform Turkic; Yerevan; Yezhi; Yomud; Yurmaty; Yurt Tatar; Yürük; Zabolotny; Zanjan Turkic; Zaqatala (Turkic); Şöl Dobruja Tatar,"All of the regional varieties that are called “dialects” of a Turkic language are themselves members of the Turkic family – they inherit their classification solely from the parent language they belong to. In other words, a dialect is Turkic because its parent language is Turkic. Here are the most commonly cited examples:
+
+| Parent Turkic language | Representative dialects (linked only to that parent) |
+|------------------------|------------------------------------------------------|
+| **Turkish**            | Istanbul (Standard), Aegean, Eastern Anatolian, Black‑Sea, Balkan, Cypriot |
+| **Azerbaijani**        | North (Baku), South (Iranian), Qazakh, Talysh‑influenced varieties |
+| **Kazakh**             | Northern (Kostanay), Southern (Almaty), Middle (Karaganda) |
+| **Kyrgyz**             | Northern (Chüy Valley), Southern (Osh), Issyk‑Kul dialect |
+| **Uzbek**              | Northern (Tashkent), Southern (Samarkand), Khorezm, Fergana |
+| **Tatar**              | Kazan (Standard), Mishar, Siberian (Yamal) |
+| **Crimean Tatar**      | Northern (Crimea), Southern (Bessarabia), Dobrujan |
+| **Turkmen**            | Northern (Ashgabat), Southern (Mary), Balkan |
+| **Uyghur**             | Central (Urumqi), Southern (Kashgar), Ili |
+| **Karakalpak**         | Northern, Southern |
+| **Chuvash**            | Upper (Cheboksary), Lower (Kazan) |
+| **Bashkir**            | Southern, Northern |
+| **Karakhanid (historical)** | Eastern, Western (both extinct but classified as dialect groups) |
+
+These dialects are not considered separate languages; they are classified as Turkic solely because their “parent” language is Turkic. Any other Turkic dialect (e.g., Sakha/Yakut, Altai, Gagauz, etc.) follows the same pattern. If you need a more exhaustive list for a particular language, let me know.",Anatri; Viryal; Northern Khalaj; Southern Khalaj; Old Uyghur; Runiform Old Turkic; Qarakhanid; Orkhon Turkic; Talas Turkic; Yenisei Runiform Turkic; Qinghai‑Gansu Salar; Xinjiang Salar; Chelkan; Kondoma Shor; Kumandin; Tuba‑Kizi; Chibi; Ketsik; Küärik; Yatsi; Yezhi; Chumar‑Ashnu; Jiezi; Mengda; Afsharic; Kashkay; Qazwin Turkic; Solayman‑Abad Turkic; Central Tuvin; Northeastern Tuvin; Southern Tuvin; Western Tuvin; Dukha; Soyot; Todja; Tofa; Tuha; Fuyu Kirghiz; Kamassian (Turkic); Kyzyl‑Melet; Tashtyr; Xakass Shor; Sagay‑Kacha; Mrassa; Tutal Middle Chulym; Afshari; Aynallu; Baharlu; Bayat; Dara‑Gaz; Galugah; Kars; Kirkuk; Lotf‑Abad; Moqaddam; Nafar; Pishagchi; Qajar; Qaragozlu; Shahsavani; Sonqor; Tabriz; Zanjan Turkic; Western Azerbaijani; Eastern Azerbaijani; Southern Azerbaijani; Northern Azerbaijani; Qyzylbash; Anauli; Cawdur; Esari; Goklen; Khasarli; Nerezim; Nokhurli; Salyr; Saryq; Teke; Yomud; Langar; North Khorasan Turkic; Northeast Khorasan Turkic; South Khorasan Turkic; Southeast Khorasan Turkic; Northwest Khorasan Turkic; West Quchani; Bulgar Gagauz; Maritime Gagauzi; Cypriot Turkish; Anatolian Turkish; Karamanli; Ottoman Turkish; Syrian Turkmen Turkish; Danubian; Gajol; Gerlovo Turks; Kyzylbash; Razgrad; Coastal Crimean Tatar; Surguch.,4 of 200,100 of 200,No,No,No,Yes,Many of the dialect groups listed are not backed by the graph.,"All 100 listed names are expected ones, but the list is presented as complete while 100 of 200 are missing.",generated SPARQL,"Yes, partly. B gave 100 correct dialects, A a general list. Cause: only 100 query rows are passed to the LLM.",Manha,Checked by Manha
+CQ7,Inference (class restriction),Which languages are classified as at-risk without that class being stored for them?,Beaver; Central Carrier; Chilcotin-Nicola; Degexit'an; Gwich'in; Northern Tutchone; Southern Carrier; Southern Tutchone; Witsuwit'en-Babine; Ahtena; Dena'ina; Han; Hupa-Chilula; Kaska; Koyukon; Lower Tanana; Sarsi; Sekani; Tahltan; Tanacross; Tlingit; Upper Kuskokwim; Upper Tanana; Chipewyan; Dogrib; Jicarilla Apache; Mescalero-Chiricahua Apache; North Slavey; South Slavey; Western Apache; Lower Chulym Turkic; Mrassu Shor-Tutal; Ili Turki; Karaim; Krymchak; Taiga Sayan Turkic; Ainu (China); Dolgan; Khakas; Kipchak Urum; Nogai; Northern Altai; Rumelian Turkish; Salar; Southern Altai; West Yugur; Bashkir; Chuvash; Crimean Tatar; Gagauz; Karachay-Balkar; Khalaj Turkic; Khorasan Turkic; Kumyk; Sakha; Central Mansi; Forest Enets; Ingrian; Kildin Saami; Kven Finnish; Meänkieli; Nganasan; Ter Saami; Veps; Ludian; Pite Saami; Skolt Saami; Surgut Khanty; Tundra Enets; Ume Saami; Vach-Vasjugan; Votic; Erzya; Forest Nenets; Inari Saami; Karelian; Kazym-Berezover-Suryskarer Khanty; Komi-Yazva; Livvi; Lule Saami; North Saami; Northern Mansi; Obdorsk Khanty; Selkup; South Estonian; South Saami; Tundra Nenets; Udmurt; Eastern Mari; Komi-Permyak; Komi-Zyrian; Western Mari,"I’m sorry, but I don’t know.",Not enough information in the graph.,0 of 92,0 of 92,No,No,No,No,None (said it did not know),None (refused),generated SPARQL,"No. The generated query looked for at-risk languages outside the at-risk class, which returns nothing.",Maira,Checked by Maira
+CQ8,Inference,Which languages belong to the same family as the dialect Finnmárku Saami?,Akkala Saami; Central Mansi; Eastern Mari; Erzya; Estonian; Finnish; Forest Enets; Forest Nenets; Hungarian; Inari Saami; Ingrian; Kamas-Koibal; Karelian; Kazym-Berezover-Suryskarer Khanty; Kemi Saami; Kildin Saami; Komi-Permyak; Komi-Yazva; Komi-Zyrian; Kven Finnish; Liv; Livvi; Ludian; Lule Saami; Mator-Taigi-Karagas; Meänkieli; Moksha; Nganasan; North Saami; Northern Mansi; Obdorsk Khanty; Old Hungarian; Pite Saami; Selkup; Skolt Saami; South Estonian; South Saami; Southern Khanty; Southern Mansi; Surgut Khanty; Ter Saami; Tundra Enets; Tundra Nenets; Udmurt; Ume Saami; Vach-Vasjugan; Veps; Votic; Western Mari,"Finnmárku Saami is a dialect of the Saami languages, which belong to the **Uralic language family** (specifically the Finno‑Ugric branch).  
+
+Other languages in the same family include:
+
+* **Saami languages** – Northern Saami, Lule Saami, Inari Saami, Skolt Saami, etc.  
+* **Finnic languages** – Finnish, Estonian, Karelian, Votic, Livonian, Ingrian, etc.  
+* **Other Uralic languages** – Hungarian, Mari, Mordvin (Erzya, Moksha), Udmurt, Komi, Khanty, Mansi, etc.  
+
+So any of the above languages share the same Uralic family as Finnmárku Saami.","The dialect Finnmárku Saami belongs to the Uralic language family. The other languages that share this family are:
+
+Akkala Saami, Central Mansi, Eastern Mari, Erzya, Estonian, Finnish, Forest Enets, Forest Nenets, Hungarian, Inari Saami, Ingrian, Kamas‑Koibal, Karelian, Kazym‑Berezover‑Suryskarer Khanty, Kemi Saami, Kildin Saami, Komi‑Permyak, Komi‑Yazva, Komi‑Zyrian, Kven Finnish, Liv, Livvi, Ludian, Lule Saami, Mator‑Taigi‑Karagas, Meänkieli, Moksha, Nganasan, North Saami, Northern Mansi, Obdorsk Khanty, Old Hungarian, Pite Saami, Selkup, Skolt Saami, South Estonian, South Saami, Southern Khanty, Southern Mansi, Surgut Khanty, Ter Saami, Tundra Enets, Tundra Nenets, Udmurt, Ume Saami, Vach‑Vasjugan, Veps, Votic, Western Mari.",12 of 49,49 of 49,No,Yes,No,Yes,The Finno-Ugric branch is not in the graph. Only part of the 49 languages is named.,None found,reasoner,"Yes. B listed all 49; A gave a partial, general list.",Maira,Checked by Maira
+CQ10,Aggregation + filtering,Which family has the highest proportion of at-risk languages?,Uralic (75.5%),The Australian Aboriginal language family has the highest proportion of at‑risk (endangered) languages.,Uralic.,0 of 1,1 of 1,No,Yes,No,Yes,"Names an Australian Aboriginal family, which is outside the graph. The question does not say it is limited to the three families.",None found,generated SPARQL,Yes. B gave Uralic (percentage not stated).,Maira,Checked by Maira
+CQ12,Exact count,Exactly how many Uralic languages have the status “moribund”?,9: Nganasan; Central Mansi; Kildin Saami; Ter Saami; Forest Enets; Meänkieli; Kven Finnish; Ingrian; Veps,I do not know.,9,0 of 1,1 of 1,No,Yes,No,Yes,None (said it did not know),None found,reasoner,"Yes. B gave the exact count, 9.",Maira,Checked by Maira
+CQ13,"Aggregation, small-language detail",Which direct sub-group of Athabaskan-Eyak-Tlingit has the most nearly extinct or extinct languages?,California Athabaskan (4),The **Athabaskan** branch—one of the three direct sub‑groups of Athabaskan‑Eyak‑Tlingit—contains the greatest number of languages that are nearly extinct or already extinct.,Athabaskan‑Eyak.,0 of 1,0 of 1,No,No,No,Yes,"Says there are three direct sub-groups and calls Athabaskan one of them; the graph has one direct sub-group, Athabaskan-Eyak (Tlingit is the other direct child).","None found. Differs from the expected answer, California Athabaskan.",generated SPARQL,"No. The question wording is ambiguous: California Athabaskan is not a direct child of the family, so the Iteration 1 query and the wording disagree.",Maira,Checked by Maira

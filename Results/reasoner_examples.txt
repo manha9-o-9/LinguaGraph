@@ -1,0 +1,53 @@
+INPUT  family: Finnmárku Saami
+OUTPUT Finnmárku Saami belongs to the Uralic family (5 steps up).
+  Finnmárku Saami | hasParent | North Saami  [stored]
+  North Saami | hasParent | Central Western Saami  [stored]
+  Central Western Saami | hasParent | Western Saami  [stored]
+  Western Saami | hasParent | Saami  [stored]
+  Saami | hasParent | Uralic  [stored]
+  Finnmárku Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+
+INPUT  connect: Finnmárku Saami, Kildin Saami
+OUTPUT Finnmárku Saami and Kildin Saami are related: they meet at Saami.
+  Finnmárku Saami | hasParent | North Saami  [stored]
+  North Saami | hasParent | Central Western Saami  [stored]
+  Central Western Saami | hasParent | Western Saami  [stored]
+  Western Saami | hasParent | Saami  [stored]
+  Kildin Saami | hasParent | Peninsular Eastern Saami  [stored]
+  Peninsular Eastern Saami | hasParent | Eastern Saami  [stored]
+  Eastern Saami | hasParent | Saami  [stored]
+  Finnmárku Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+  Kildin Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+
+INPUT  connect: Turkish, Navajo
+OUTPUT Turkish and Navajo are not in the same family. They are linked only through shared facts (2 hops).
+  Turkish | hasFeatureValue | 82A Order of Subject and Verb = SV  [stored]
+  Navajo | hasFeatureValue | 82A Order of Subject and Verb = SV  [stored]
+
+INPUT  risk: North Saami
+OUTPUT North Saami is at risk (shifting).
+  North Saami | hasStatus | shifting  [stored]
+  North Saami | type | ShiftingLanguage  [inferred]  because: ShiftingLanguage is defined as anything with status shifting
+  North Saami | type | AtRiskLanguage  [inferred]  because: ShiftingLanguage is a subclass of AtRiskLanguage
+
+INPUT  members: Western Saami
+OUTPUT 5 matching language entries under Western Saami: Lule Saami, North Saami, Pite Saami, South Saami, Ume Saami
+  Lule Saami | hasParent | Lule-Pite Saami  [stored]
+  Lule-Pite Saami | hasParent | Central Western Saami  [stored]
+  Central Western Saami | hasParent | Western Saami  [stored]
+  Lule Saami | hasStatus | shifting  [stored]
+  North Saami | hasParent | Central Western Saami  [stored]
+  North Saami | hasStatus | shifting  [stored]
+  Pite Saami | hasParent | Lule-Pite Saami  [stored]
+  Pite Saami | hasStatus | nearly extinct  [stored]
+  South Saami | hasParent | Southwestern Saami  [stored]
+  Southwestern Saami | hasParent | Western Saami  [stored]
+  South Saami | hasStatus | shifting  [stored]
+  Ume Saami | hasParent | Southwestern Saami  [stored]
+  Ume Saami | hasStatus | nearly extinct  [stored]
+  Lule Saami | hasAncestor | Western Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+  North Saami | hasAncestor | Western Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+  Pite Saami | hasAncestor | Western Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+  South Saami | hasAncestor | Western Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+  Ume Saami | hasAncestor | Western Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+

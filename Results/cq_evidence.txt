@@ -1,0 +1,553 @@
+Model: openai/gpt-oss-120b, temperature: 0
+
+===== CQ1: Which other at-risk languages belong to the same family as North Saami?
+Method: reasoner
+Query: 
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: North Saami (Language)
+[reasoner result] 36 other at-risk languages share the Uralic family with North Saami: Central Mansi, Eastern Mari, Erzya, Forest Enets, Forest Nenets, Inari Saami, Ingrian, Karelian, Kazym-Berezover-Suryskarer Khanty, Kildin Saami, Komi-Permyak, Komi-Yazva, Komi-Zyrian, Kven Finnish, Livvi, Ludian, Lule Saami, Meänkieli, Nganasan, Northern Mansi, Obdorsk Khanty, Pite Saami, Selkup, Skolt Saami, South Estonian, South Saami, Surgut Khanty, Ter Saami, Tundra Enets, Tundra Nenets, Udmurt, Ume Saami, Vach-Vasjugan, Veps, Votic, Western Mari
+Central Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Eastern Mari | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Erzya | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Forest Enets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Forest Nenets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Inari Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ingrian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Karelian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kazym-Berezover-Suryskarer Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kildin Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Permyak | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Yazva | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Zyrian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kven Finnish | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Livvi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ludian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Lule Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Meänkieli | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Nganasan | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Northern Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Obdorsk Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Pite Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Selkup | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Skolt Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+South Estonian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+South Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Surgut Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ter Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Tundra Enets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Tundra Nenets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Udmurt | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ume Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Vach-Vasjugan | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Veps | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Votic | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Western Mari | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+North Saami | hasAncestor | Central Western Saami  [inferred]
+North Saami | hasAncestor | Saami  [inferred]
+North Saami | hasAncestor | Uralic  [inferred]
+North Saami | hasAncestor | Western Saami  [inferred]
+North Saami | hasChild | Finnmárku Saami  [inferred]
+North Saami | hasChild | Sea Lappish  [inferred]
+North Saami | hasChild | Torne Saami  [inferred]
+North Saami | type | AtRiskLanguage  [inferred]
+North Saami | type | Languoid  [inferred]
+North Saami | type | ShiftingLanguage  [inferred]
+North Saami | hasParent | Central Western Saami  [stored]
+Central Western Saami | hasParent | Western Saami  [stored]
+Western Saami | hasParent | Saami  [stored]
+Saami | hasParent | Uralic  [stored]
+Central Mansi | hasParent | North-Central Mansi  [stored]
+North-Central Mansi | hasParent | Mansic  [stored]
+Mansic | hasParent | Uralic  [stored]
+Central Mansi | hasStatus | moribund  [stored]
+Eastern Mari | hasParent | Mari  [stored]
+Mari | hasParent | Uralic  [stored]
+Eastern Mari | hasStatus | threatened  [stored]
+Erzya | hasParent | Mordvin  [stored]
+Mordvin | hasParent | Uralic  [stored]
+Erzya | hasStatus | shifting  [stored]
+
+===== CQ2: Which languages with Object-Verb order (WALS 83A = OV), like Turkish, belong to a different family from Turkish?
+Method: generated SPARQL
+Query: SELECT ?langLabel ?familyLabel WHERE {
+  BIND (<http://linguagraph.example.org/data/languoid/nucl1301> AS ?turkish)
+  ?turkish lg:hasAncestor ?turkFamily .
+  ?turkFamily a lg:Family .
+
+  ?lang a lg:Language .
+  ?lang lg:hasFeatureValue ?val .
+  ?val lg:valueOfFeature <http://linguagraph.example.org/data/feature/83A> .
+  ?val rdfs:label "OV" .
+
+  ?lang lg:hasAncestor ?family .
+  ?family a lg:Family .
+  FILTER(?family != ?turkFamily)
+
+  ?lang rdfs:label ?langLabel .
+  ?family rdfs:label ?familyLabel .
+}
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Turkish (Language)
+[query result] This SPARQL query was run on the graph: SELECT ?langLabel ?familyLabel WHERE { BIND (<http://linguagraph.example.org/data/languoid/nucl1301> AS ?turkish) ?turkish lg:hasAncestor ?turkFamily . ?turkFamily a lg:Family . ?lang a lg:Language . ?lang lg:hasFeatureValue ?val . ?val lg:valueOfFeature <http://linguagraph.example.org/data/feature/83A> . ?val rdfs:label "OV" . ?lang lg:hasAncestor ?family . ?family a lg:Family . FILTER(?family != ?turkFamily) ?lang rdfs:label ?langLabel . ?family rdfs:label ?familyLabel . }
+[query result] Every row below already satisfies all conditions of that query:
+[query result] langLabel = Kazym-Berezover-Suryskarer Khanty, familyLabel = Uralic
+[query result] langLabel = Udmurt, familyLabel = Uralic
+[query result] langLabel = Tundra Nenets, familyLabel = Uralic
+[query result] langLabel = Koyukon, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Chipewyan, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Eastern Mari, familyLabel = Uralic
+[query result] langLabel = Kamas-Koibal, familyLabel = Uralic
+[query result] langLabel = Nganasan, familyLabel = Uralic
+[query result] langLabel = Navajo, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Komi-Permyak, familyLabel = Uralic
+[query result] langLabel = Northern Mansi, familyLabel = Uralic
+[query result] langLabel = Sarsi, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Tlingit, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Tanacross, familyLabel = Athabaskan-Eyak-Tlingit
+[query result] langLabel = Selkup, familyLabel = Uralic
+[query result] langLabel = Western Apache, familyLabel = Athabaskan-Eyak-Tlingit
+Turkish | hasAncestor | Common Turkic  [inferred]
+Turkish | hasAncestor | Nuclear Oghuz  [inferred]
+Turkish | hasAncestor | Oghuz  [inferred]
+Turkish | hasAncestor | Turkic  [inferred]
+Turkish | hasAncestor | West Oghuz  [inferred]
+Turkish | hasChild | Anatolian Turkish  [inferred]
+Turkish | hasChild | Cypriot Turkish  [inferred]
+Turkish | hasChild | Karamanli  [inferred]
+Turkish | hasChild | Ottoman Turkish  [inferred]
+Turkish | hasChild | Syrian Turkmen Turkish  [inferred]
+Turkish | type | Languoid  [inferred]
+Turkish | derivedFrom | Glottolog (CC BY 4.0)  [stored]
+Turkish | derivedFrom | WALS Online (CC BY 4.0)  [stored]
+Turkish | glottocode | nucl1301  [stored]
+Turkish | hasFeatureValue | 26A Prefixing vs. Suffixing in Inflectional Morphology = Strongly suffixing  [stored]
+Turkish | hasFeatureValue | 51A Position of Case Affixes = Case suffixes  [stored]
+Turkish | hasFeatureValue | 82A Order of Subject and Verb = SV  [stored]
+Turkish | hasFeatureValue | 83A Order of Object and Verb = OV  [stored]
+Turkish | hasFeatureValue | 85A Order of Adposition and Noun Phrase = Postpositions  [stored]
+Turkish | hasFeatureValue | 87A Order of Adjective and Noun = Adjective-Noun  [stored]
+Turkish | hasParent | West Oghuz  [stored]
+Turkish | hasStatus | not endangered  [stored]
+Turkish | inMacroarea | Eurasia  [stored]
+Turkish | iso639Code | tur  [stored]
+Turkish | latitude | 39.8667  [stored]
+Turkish | longitude | 32.8667  [stored]
+Turkish | spokenIn | AL  [stored]
+Turkish | spokenIn | AM  [stored]
+Turkish | spokenIn | AZ  [stored]
+Turkish | spokenIn | BG  [stored]
+Turkish | spokenIn | CY  [stored]
+Turkish | spokenIn | GE  [stored]
+Turkish | spokenIn | GR  [stored]
+Turkish | spokenIn | IQ  [stored]
+Turkish | spokenIn | IR  [stored]
+Turkish | spokenIn | MK  [stored]
+Turkish | spokenIn | SY  [stored]
+Turkish | spokenIn | TR  [stored]
+Turkish | type | Language  [stored]
+
+===== CQ3: In which countries and macroareas are the Saami languages with status moribund or worse spoken?
+Method: reasoner
+Query: 
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Saami (SubGroup)
+[reasoner result] 7 matching language entries under Saami: Akkala Saami, Kemi Saami, Kildin Saami, Pite Saami, Skolt Saami, Ter Saami, Ume Saami | Akkala Saami: countries RU; macroarea Eurasia | Kemi Saami: countries FI; macroarea Eurasia | Kildin Saami: countries RU; macroarea Eurasia | Pite Saami: countries NO, SE; macroarea Eurasia | Skolt Saami: countries RU, FI, NO; macroarea Eurasia | Ter Saami: countries RU; macroarea Eurasia | Ume Saami: countries SE; macroarea Eurasia
+Akkala Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kemi Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kildin Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Pite Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Skolt Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ter Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ume Saami | hasAncestor | Saami  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ume Saami | spokenIn | SE  [stored]
+Ter Saami | spokenIn | RU  [stored]
+Skolt Saami | spokenIn | NO  [stored]
+Skolt Saami | spokenIn | FI  [stored]
+Skolt Saami | spokenIn | RU  [stored]
+Pite Saami | spokenIn | SE  [stored]
+Pite Saami | spokenIn | NO  [stored]
+Kildin Saami | spokenIn | RU  [stored]
+Kemi Saami | spokenIn | FI  [stored]
+Akkala Saami | spokenIn | RU  [stored]
+Akkala Saami | hasParent | Mainland Eastern Saami  [stored]
+Mainland Eastern Saami | hasParent | Eastern Saami  [stored]
+Eastern Saami | hasParent | Saami  [stored]
+Akkala Saami | hasStatus | extinct  [stored]
+Kemi Saami | hasParent | Mainland Eastern Saami  [stored]
+Kemi Saami | hasStatus | extinct  [stored]
+Kildin Saami | hasParent | Peninsular Eastern Saami  [stored]
+Peninsular Eastern Saami | hasParent | Eastern Saami  [stored]
+Kildin Saami | hasStatus | moribund  [stored]
+Pite Saami | hasParent | Lule-Pite Saami  [stored]
+Lule-Pite Saami | hasParent | Central Western Saami  [stored]
+Central Western Saami | hasParent | Western Saami  [stored]
+Western Saami | hasParent | Saami  [stored]
+Pite Saami | hasStatus | nearly extinct  [stored]
+Skolt Saami | hasParent | Mainland Eastern Saami  [stored]
+Skolt Saami | hasStatus | nearly extinct  [stored]
+Ter Saami | hasParent | Peninsular Eastern Saami  [stored]
+Ter Saami | hasStatus | moribund  [stored]
+Ume Saami | hasParent | Southwestern Saami  [stored]
+Southwestern Saami | hasParent | Western Saami  [stored]
+Ume Saami | hasStatus | nearly extinct  [stored]
+
+===== CQ5: What is the full classification path from North Saami to its top-level family?
+Method: reasoner
+Query: 
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: North Saami (Language)
+[reasoner result] North Saami belongs to the Uralic family (4 steps up).
+North Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+North Saami | hasAncestor | Central Western Saami  [inferred]
+North Saami | hasAncestor | Saami  [inferred]
+North Saami | hasAncestor | Uralic  [inferred]
+North Saami | hasAncestor | Western Saami  [inferred]
+North Saami | hasChild | Finnmárku Saami  [inferred]
+North Saami | hasChild | Sea Lappish  [inferred]
+North Saami | hasChild | Torne Saami  [inferred]
+North Saami | type | AtRiskLanguage  [inferred]
+North Saami | type | Languoid  [inferred]
+North Saami | type | ShiftingLanguage  [inferred]
+North Saami | hasParent | Central Western Saami  [stored]
+Central Western Saami | hasParent | Western Saami  [stored]
+Western Saami | hasParent | Saami  [stored]
+Saami | hasParent | Uralic  [stored]
+North Saami | derivedFrom | Glottolog (CC BY 4.0)  [stored]
+North Saami | derivedFrom | WALS Online (CC BY 4.0)  [stored]
+North Saami | glottocode | nort2671  [stored]
+North Saami | hasFeatureValue | 26A Prefixing vs. Suffixing in Inflectional Morphology = Strongly suffixing  [stored]
+North Saami | hasFeatureValue | 51A Position of Case Affixes = Case suffixes  [stored]
+North Saami | hasFeatureValue | 82A Order of Subject and Verb = SV  [stored]
+North Saami | hasFeatureValue | 83A Order of Object and Verb = VO  [stored]
+North Saami | hasFeatureValue | 85A Order of Adposition and Noun Phrase = Postpositions  [stored]
+North Saami | hasFeatureValue | 87A Order of Adjective and Noun = Adjective-Noun  [stored]
+North Saami | hasStatus | shifting  [stored]
+North Saami | inMacroarea | Eurasia  [stored]
+North Saami | iso639Code | sme  [stored]
+North Saami | latitude | 68.725  [stored]
+North Saami | longitude | 22.1113  [stored]
+North Saami | spokenIn | FI  [stored]
+North Saami | spokenIn | NO  [stored]
+North Saami | spokenIn | RU  [stored]
+North Saami | spokenIn | SE  [stored]
+North Saami | type | Language  [stored]
+
+===== CQ6: Which dialects belong to the Turkic family, even though each is linked only to its parent?
+Method: generated SPARQL
+Query: SELECT ?dialect ?dialectLabel WHERE {
+  ?dialect a lg:Dialect ;
+           rdfs:label ?dialectLabel ;
+           lg:hasParent+ <http://linguagraph.example.org/data/languoid/turk1311> .
+}
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Turkic (Family)
+[query result] This SPARQL query was run on the graph: SELECT ?dialect ?dialectLabel WHERE { ?dialect a lg:Dialect ; rdfs:label ?dialectLabel ; lg:hasParent+ <http://linguagraph.example.org/data/languoid/turk1311> . }
+[query result] Every row below already satisfies all conditions of that query:
+[query result] dialect = http://linguagraph.example.org/data/languoid/anat1247, dialectLabel = Anatri
+[query result] dialect = http://linguagraph.example.org/data/languoid/viry1239, dialectLabel = Viryal
+[query result] dialect = http://linguagraph.example.org/data/languoid/nort3422, dialectLabel = Northern Khalaj
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout3395, dialectLabel = Southern Khalaj
+[query result] dialect = http://linguagraph.example.org/data/languoid/oldu1239, dialectLabel = Old Uyghur
+[query result] dialect = http://linguagraph.example.org/data/languoid/runi1234, dialectLabel = Runiform Old Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/qara1244, dialectLabel = Qarakhanid
+[query result] dialect = http://linguagraph.example.org/data/languoid/orkh1234, dialectLabel = Orkhon Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/tala1299, dialectLabel = Talas Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/yeni1257, dialectLabel = Yenisei Runiform Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/qing1243, dialectLabel = Qinghai-Gansu Salar
+[query result] dialect = http://linguagraph.example.org/data/languoid/xinj1234, dialectLabel = Xinjiang Salar
+[query result] dialect = http://linguagraph.example.org/data/languoid/chel1242, dialectLabel = Chelkan
+[query result] dialect = http://linguagraph.example.org/data/languoid/kond1293, dialectLabel = Kondoma Shor
+[query result] dialect = http://linguagraph.example.org/data/languoid/kuma1284, dialectLabel = Kumandin
+[query result] dialect = http://linguagraph.example.org/data/languoid/tuba1280, dialectLabel = Tuba-Kizi
+[query result] dialect = http://linguagraph.example.org/data/languoid/chib1271, dialectLabel = Chibi
+[query result] dialect = http://linguagraph.example.org/data/languoid/kets1234, dialectLabel = Ketsik
+[query result] dialect = http://linguagraph.example.org/data/languoid/kuar1234, dialectLabel = Küärik
+[query result] dialect = http://linguagraph.example.org/data/languoid/yats1234, dialectLabel = Yatsi
+[query result] dialect = http://linguagraph.example.org/data/languoid/yezh1234, dialectLabel = Yezhi
+[query result] dialect = http://linguagraph.example.org/data/languoid/chum1266, dialectLabel = Chumar-Ashnu
+[query result] dialect = http://linguagraph.example.org/data/languoid/jiez1238, dialectLabel = Jiezi
+[query result] dialect = http://linguagraph.example.org/data/languoid/meng1262, dialectLabel = Mengda
+[query result] dialect = http://linguagraph.example.org/data/languoid/afsh1239, dialectLabel = Afsharic
+[query result] dialect = http://linguagraph.example.org/data/languoid/kash1283, dialectLabel = Kashkay
+[query result] dialect = http://linguagraph.example.org/data/languoid/qazw1234, dialectLabel = Qazwin Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/sola1234, dialectLabel = Solayman-Abad Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/cent1993, dialectLabel = Central Tuvin
+[query result] dialect = http://linguagraph.example.org/data/languoid/nort2687, dialectLabel = Northeastern Tuvin
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout2695, dialectLabel = Southern Tuvin
+[query result] dialect = http://linguagraph.example.org/data/languoid/west2401, dialectLabel = Western Tuvin
+[query result] dialect = http://linguagraph.example.org/data/languoid/dukh1234, dialectLabel = Dukha
+[query result] dialect = http://linguagraph.example.org/data/languoid/soyo1234, dialectLabel = Soyot
+[query result] dialect = http://linguagraph.example.org/data/languoid/todj1234, dialectLabel = Todja
+[query result] dialect = http://linguagraph.example.org/data/languoid/tofa1248, dialectLabel = Tofa
+[query result] dialect = http://linguagraph.example.org/data/languoid/tuha1234, dialectLabel = Tuha
+[query result] dialect = http://linguagraph.example.org/data/languoid/fuyu1243, dialectLabel = Fuyu Kirghiz
+[query result] dialect = http://linguagraph.example.org/data/languoid/kama1354, dialectLabel = Kamassian (Turkic)
+[query result] dialect = http://linguagraph.example.org/data/languoid/kyzy1246, dialectLabel = Kyzyl-Melet
+[query result] dialect = http://linguagraph.example.org/data/languoid/tash1234, dialectLabel = Tashtyr
+[query result] dialect = http://linguagraph.example.org/data/languoid/xaka1234, dialectLabel = Xakass Shor
+[query result] dialect = http://linguagraph.example.org/data/languoid/saga1267, dialectLabel = Sagay-Kacha
+[query result] dialect = http://linguagraph.example.org/data/languoid/mras1239, dialectLabel = Mrassa
+[query result] dialect = http://linguagraph.example.org/data/languoid/tuta1234, dialectLabel = Tutal Middle Chulym
+[query result] dialect = http://linguagraph.example.org/data/languoid/afsh1238, dialectLabel = Afshari
+[query result] dialect = http://linguagraph.example.org/data/languoid/ayna1239, dialectLabel = Aynallu
+[query result] dialect = http://linguagraph.example.org/data/languoid/baha1255, dialectLabel = Baharlu
+[query result] dialect = http://linguagraph.example.org/data/languoid/baya1256, dialectLabel = Bayat
+[query result] dialect = http://linguagraph.example.org/data/languoid/dara1256, dialectLabel = Dara-Gaz
+[query result] dialect = http://linguagraph.example.org/data/languoid/galu1241, dialectLabel = Galugah
+[query result] dialect = http://linguagraph.example.org/data/languoid/kars1238, dialectLabel = Kars
+[query result] dialect = http://linguagraph.example.org/data/languoid/kirk1242, dialectLabel = Kirkuk
+[query result] dialect = http://linguagraph.example.org/data/languoid/lotf1234, dialectLabel = Lotf-Abad
+[query result] dialect = http://linguagraph.example.org/data/languoid/moqa1238, dialectLabel = Moqaddam
+[query result] dialect = http://linguagraph.example.org/data/languoid/nafa1255, dialectLabel = Nafar
+[query result] dialect = http://linguagraph.example.org/data/languoid/pish1238, dialectLabel = Pishagchi
+[query result] dialect = http://linguagraph.example.org/data/languoid/qaja1238, dialectLabel = Qajar
+[query result] dialect = http://linguagraph.example.org/data/languoid/qara1243, dialectLabel = Qaragozlu
+[query result] dialect = http://linguagraph.example.org/data/languoid/shah1257, dialectLabel = Shahsavani
+[query result] dialect = http://linguagraph.example.org/data/languoid/sonq1234, dialectLabel = Sonqor
+[query result] dialect = http://linguagraph.example.org/data/languoid/tabr1242, dialectLabel = Tabriz
+[query result] dialect = http://linguagraph.example.org/data/languoid/zanj1239, dialectLabel = Zanjan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/west2924, dialectLabel = Western Azerbaijani
+[query result] dialect = http://linguagraph.example.org/data/languoid/east2839, dialectLabel = Eastern Azerbaijani
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout3306, dialectLabel = Southern Azerbaijani
+[query result] dialect = http://linguagraph.example.org/data/languoid/nort3322, dialectLabel = Northern Azerbaijani
+[query result] dialect = http://linguagraph.example.org/data/languoid/qyzy1236, dialectLabel = Qyzylbash
+[query result] dialect = http://linguagraph.example.org/data/languoid/anau1242, dialectLabel = Anauli
+[query result] dialect = http://linguagraph.example.org/data/languoid/cawd1238, dialectLabel = Cawdur
+[query result] dialect = http://linguagraph.example.org/data/languoid/esar1239, dialectLabel = Esari
+[query result] dialect = http://linguagraph.example.org/data/languoid/gokl1239, dialectLabel = Goklen
+[query result] dialect = http://linguagraph.example.org/data/languoid/khas1270, dialectLabel = Khasarli
+[query result] dialect = http://linguagraph.example.org/data/languoid/nere1239, dialectLabel = Nerezim
+[query result] dialect = http://linguagraph.example.org/data/languoid/nokh1239, dialectLabel = Nokhurli
+[query result] dialect = http://linguagraph.example.org/data/languoid/saly1244, dialectLabel = Salyr
+[query result] dialect = http://linguagraph.example.org/data/languoid/sary1240, dialectLabel = Saryq
+[query result] dialect = http://linguagraph.example.org/data/languoid/teke1272, dialectLabel = Teke
+[query result] dialect = http://linguagraph.example.org/data/languoid/yomu1239, dialectLabel = Yomud
+[query result] dialect = http://linguagraph.example.org/data/languoid/lang1340, dialectLabel = Langar
+[query result] dialect = http://linguagraph.example.org/data/languoid/nort2689, dialectLabel = North Khorasan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/nort3352, dialectLabel = Northeast Khorasan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout2698, dialectLabel = South Khorasan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout3335, dialectLabel = Southeast Khorasan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/west2403, dialectLabel = Northwest Khorasan Turkic
+[query result] dialect = http://linguagraph.example.org/data/languoid/west2950, dialectLabel = West Quchani
+[query result] dialect = http://linguagraph.example.org/data/languoid/bulg1263, dialectLabel = Bulgar Gagauz
+[query result] dialect = http://linguagraph.example.org/data/languoid/mari1413, dialectLabel = Maritime Gagauzi
+[query result] dialect = http://linguagraph.example.org/data/languoid/cypr1251, dialectLabel = Cypriot Turkish
+[query result] dialect = http://linguagraph.example.org/data/languoid/anat1259, dialectLabel = Anatolian Turkish
+[query result] dialect = http://linguagraph.example.org/data/languoid/kara1469, dialectLabel = Karamanli
+[query result] dialect = http://linguagraph.example.org/data/languoid/otto1234, dialectLabel = Ottoman Turkish
+[query result] dialect = http://linguagraph.example.org/data/languoid/syri1244, dialectLabel = Syrian Turkmen Turkish
+[query result] dialect = http://linguagraph.example.org/data/languoid/danu1248, dialectLabel = Danubian
+[query result] dialect = http://linguagraph.example.org/data/languoid/gajo1239, dialectLabel = Gajol
+[query result] dialect = http://linguagraph.example.org/data/languoid/gerl1239, dialectLabel = Gerlovo Turks
+[query result] dialect = http://linguagraph.example.org/data/languoid/kyzy1245, dialectLabel = Kyzylbash
+[query result] dialect = http://linguagraph.example.org/data/languoid/razg1238, dialectLabel = Razgrad
+[query result] dialect = http://linguagraph.example.org/data/languoid/sout2700, dialectLabel = Coastal Crimean Tatar
+[query result] dialect = http://linguagraph.example.org/data/languoid/surg1247, dialectLabel = Surguch
+Turkic | hasChild | Bolgar  [inferred]
+Turkic | hasChild | Common Turkic  [inferred]
+Turkic | type | Languoid  [inferred]
+Turkic | derivedFrom | Glottolog (CC BY 4.0)  [stored]
+Turkic | glottocode | turk1311  [stored]
+Turkic | inMacroarea | Eurasia  [stored]
+Turkic | latitude | 49.345  [stored]
+Turkic | longitude | 64.8007  [stored]
+Turkic | type | Family  [stored]
+
+===== CQ7: Which languages are classified as at-risk without that class being stored for them?
+Method: generated SPARQL
+Query: SELECT ?lang ?label WHERE {
+  ?lang a lg:Language .
+  ?lang rdfs:label ?label .
+  ?lang lg:hasStatus ?status .
+  ?status lg:severityLevel ?level .
+  FILTER(?level >= 2 && ?level <= 5) .
+  FILTER NOT EXISTS { ?lang a lg:AtRiskLanguage }
+}
+Evidence sent to the LLM:
+
+
+===== CQ8: Which languages belong to the same family as the dialect Finnmárku Saami?
+Method: reasoner
+Query: 
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Finnmárku Saami (Dialect)
+[reasoner result] 49 other languages share the Uralic family with Finnmárku Saami: Akkala Saami, Central Mansi, Eastern Mari, Erzya, Estonian, Finnish, Forest Enets, Forest Nenets, Hungarian, Inari Saami, Ingrian, Kamas-Koibal, Karelian, Kazym-Berezover-Suryskarer Khanty, Kemi Saami, Kildin Saami, Komi-Permyak, Komi-Yazva, Komi-Zyrian, Kven Finnish, Liv, Livvi, Ludian, Lule Saami, Mator-Taigi-Karagas, Meänkieli, Moksha, Nganasan, North Saami, Northern Mansi, Obdorsk Khanty, Old Hungarian, Pite Saami, Selkup, Skolt Saami, South Estonian, South Saami, Southern Khanty, Southern Mansi, Surgut Khanty, Ter Saami, Tundra Enets, Tundra Nenets, Udmurt, Ume Saami, Vach-Vasjugan, Veps, Votic, Western Mari
+Akkala Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Central Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Eastern Mari | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Erzya | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Estonian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Finnish | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Forest Enets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Forest Nenets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Hungarian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Inari Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ingrian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kamas-Koibal | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Karelian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kazym-Berezover-Suryskarer Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kemi Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kildin Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Permyak | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Yazva | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Komi-Zyrian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kven Finnish | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Liv | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Livvi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ludian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Lule Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Mator-Taigi-Karagas | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Meänkieli | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Moksha | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Nganasan | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+North Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Northern Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Obdorsk Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Old Hungarian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Pite Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Selkup | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Skolt Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+South Estonian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+South Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Southern Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Southern Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Surgut Khanty | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ter Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Tundra Enets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Tundra Nenets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Udmurt | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ume Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Vach-Vasjugan | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Veps | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Votic | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Western Mari | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Finnmárku Saami | hasAncestor | Central Western Saami  [inferred]
+Finnmárku Saami | hasAncestor | North Saami  [inferred]
+Finnmárku Saami | hasAncestor | Saami  [inferred]
+Finnmárku Saami | hasAncestor | Uralic  [inferred]
+Finnmárku Saami | hasAncestor | Western Saami  [inferred]
+Finnmárku Saami | hasChild | Eastern Finnmarku Saami  [inferred]
+Finnmárku Saami | hasChild | Western Finnmarku Saami  [inferred]
+Finnmárku Saami | type | Languoid  [inferred]
+Finnmárku Saami | hasParent | North Saami  [stored]
+North Saami | hasParent | Central Western Saami  [stored]
+Central Western Saami | hasParent | Western Saami  [stored]
+
+===== CQ10: Which family has the highest proportion of at-risk languages?
+Method: generated SPARQL
+Query: SELECT ?familyLabel ( (COUNT(?atRisk) / COUNT(?lang)) AS ?proportion )
+WHERE {
+  ?lang a lg:Language ;
+        lg:hasAncestor ?family ;
+        rdfs:label ?langLabel .
+  ?family a lg:Family ;
+          rdfs:label ?familyLabel .
+  OPTIONAL {
+    ?lang a lg:AtRiskLanguage .
+    BIND(?lang AS ?atRisk)
+  }
+}
+GROUP BY ?familyLabel
+ORDER BY DESC(?proportion)
+LIMIT 1
+Evidence sent to the LLM:
+[query result] This SPARQL query was run on the graph: SELECT ?familyLabel ( (COUNT(?atRisk) / COUNT(?lang)) AS ?proportion ) WHERE { ?lang a lg:Language ; lg:hasAncestor ?family ; rdfs:label ?langLabel . ?family a lg:Family ; rdfs:label ?familyLabel . OPTIONAL { ?lang a lg:AtRiskLanguage . BIND(?lang AS ?atRisk) } } GROUP BY ?familyLabel ORDER BY DESC(?proportion) LIMIT 1
+[query result] Every row below already satisfies all conditions of that query:
+[query result] familyLabel = Uralic, proportion = 0.755102040816326530612245
+
+===== CQ12: Exactly how many Uralic languages have the status “moribund”?
+Method: reasoner
+Query: 
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Uralic (Family)
+[reasoner result] 9 language entries under Uralic have the status moribund: Central Mansi, Forest Enets, Ingrian, Kildin Saami, Kven Finnish, Meänkieli, Nganasan, Ter Saami, Veps
+Central Mansi | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Forest Enets | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ingrian | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kildin Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Kven Finnish | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Meänkieli | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Nganasan | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Ter Saami | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Veps | hasAncestor | Uralic  [inferred]  because: hasParent is a sub-property of hasAncestor, and hasAncestor is transitive
+Akkala Saami | hasParent | Mainland Eastern Saami  [stored]
+Mainland Eastern Saami | hasParent | Eastern Saami  [stored]
+Eastern Saami | hasParent | Saami  [stored]
+Saami | hasParent | Uralic  [stored]
+Central Mansi | hasParent | North-Central Mansi  [stored]
+North-Central Mansi | hasParent | Mansic  [stored]
+Mansic | hasParent | Uralic  [stored]
+Central Mansi | hasStatus | moribund  [stored]
+Forest Enets | hasParent | Enets  [stored]
+Enets | hasParent | Enets-Nenets  [stored]
+Enets-Nenets | hasParent | Samoyedic  [stored]
+Samoyedic | hasParent | Uralic  [stored]
+Forest Enets | hasStatus | moribund  [stored]
+Ingrian | hasParent | Ladogan  [stored]
+Ladogan | hasParent | North Finnic  [stored]
+North Finnic | hasParent | Neva  [stored]
+Neva | hasParent | Coastal Finnic  [stored]
+Coastal Finnic | hasParent | Finnic  [stored]
+Finnic | hasParent | Uralic  [stored]
+Ingrian | hasStatus | moribund  [stored]
+Kamas-Koibal | hasParent | Kamas-Selkup  [stored]
+Kamas-Selkup | hasParent | Samoyedic  [stored]
+Kemi Saami | hasParent | Mainland Eastern Saami  [stored]
+Kildin Saami | hasParent | Peninsular Eastern Saami  [stored]
+Peninsular Eastern Saami | hasParent | Eastern Saami  [stored]
+Kildin Saami | hasStatus | moribund  [stored]
+Kven Finnish | hasParent | Nuclear Finnish  [stored]
+Nuclear Finnish | hasParent | North Finnic  [stored]
+Kven Finnish | hasStatus | moribund  [stored]
+Liv | hasParent | Coastal Finnic  [stored]
+Ludian | hasParent | East Ladoga  [stored]
+East Ladoga | hasParent | Ladogan  [stored]
+Mator-Taigi-Karagas | hasParent | Samoyedic  [stored]
+Meänkieli | hasParent | Nuclear Finnish  [stored]
+Meänkieli | hasStatus | moribund  [stored]
+Nganasan | hasParent | Samoyedic  [stored]
+Nganasan | hasStatus | moribund  [stored]
+Old Hungarian | hasParent | Hungaric  [stored]
+Hungaric | hasParent | Uralic  [stored]
+Pite Saami | hasParent | Lule-Pite Saami  [stored]
+Lule-Pite Saami | hasParent | Central Western Saami  [stored]
+Central Western Saami | hasParent | Western Saami  [stored]
+Western Saami | hasParent | Saami  [stored]
+Skolt Saami | hasParent | Mainland Eastern Saami  [stored]
+Southern Khanty | hasParent | Khantyic  [stored]
+Khantyic | hasParent | Uralic  [stored]
+Southern Mansi | hasParent | Mansic  [stored]
+Surgut Khanty | hasParent | East Khanty  [stored]
+East Khanty | hasParent | Khantyic  [stored]
+Ter Saami | hasParent | Peninsular Eastern Saami  [stored]
+Ter Saami | hasStatus | moribund  [stored]
+
+===== CQ13: Which direct sub-group of Athabaskan-Eyak-Tlingit has the most nearly extinct or extinct languages?
+Method: generated SPARQL
+Query: SELECT ?subgroupLabel (COUNT(?lang) AS ?num) WHERE {
+  ?subgroup a lg:SubGroup ;
+            lg:hasParent <http://linguagraph.example.org/data/languoid/atha1245> ;
+            rdfs:label ?subgroupLabel .
+  ?lang a lg:Language ;
+        lg:hasParent ?subgroup ;
+        lg:hasStatus ?status .
+  ?status lg:severityLevel ?level .
+  FILTER(?level = 5 || ?level = 6)
+}
+GROUP BY ?subgroup ?subgroupLabel
+ORDER BY DESC(?num)
+LIMIT 1
+Evidence sent to the LLM:
+[note] The names written in the question, even if spelled a little differently, mean these graph entries: Athabaskan-Eyak-Tlingit (Family)
+[query result] This SPARQL query was run on the graph: SELECT ?subgroupLabel (COUNT(?lang) AS ?num) WHERE { ?subgroup a lg:SubGroup ; lg:hasParent <http://linguagraph.example.org/data/languoid/atha1245> ; rdfs:label ?subgroupLabel . ?lang a lg:Language ; lg:hasParent ?subgroup ; lg:hasStatus ?status . ?status lg:severityLevel ?level . FILTER(?level = 5 || ?level = 6) } GROUP BY ?subgroup ?subgroupLabel ORDER BY DESC(?num) LIMIT 1
+[query result] Every row below already satisfies all conditions of that query:
+[query result] subgroupLabel = Athabaskan-Eyak, num = 1
+Athabaskan-Eyak-Tlingit | hasChild | Athabaskan-Eyak  [inferred]
+Athabaskan-Eyak-Tlingit | hasChild | Tlingit  [inferred]
+Athabaskan-Eyak-Tlingit | type | Languoid  [inferred]
+Athabaskan-Eyak-Tlingit | derivedFrom | Glottolog (CC BY 4.0)  [stored]
+Athabaskan-Eyak-Tlingit | glottocode | atha1245  [stored]
+Athabaskan-Eyak-Tlingit | inMacroarea | North America  [stored]
+Athabaskan-Eyak-Tlingit | latitude | 57.7506  [stored]
+Athabaskan-Eyak-Tlingit | longitude | -134.714  [stored]
+Athabaskan-Eyak-Tlingit | type | Family  [stored]
