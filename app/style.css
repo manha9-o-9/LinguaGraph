@@ -1,0 +1,112 @@
+/* Look of the LinguaGraph screen (loaded by app.py) */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+    --page: #efe9dc;
+    --card: #faf7f0;
+    --line: #d9d2c3;
+    --ink: #2b2f2e;
+    --muted: #6b6f68;
+    --dark: #2f3433;
+    --code: #2a2e2d;
+    --code-text: #e8e6df;
+    --blue: #c6d5e1;
+    --sage: #8e9e94;
+    --answer: #c3ccc5;
+}
+
+.stApp { background: var(--page); color: var(--ink); font-family: 'Inter', sans-serif; }
+header[data-testid="stHeader"] { background: transparent; }
+.block-container { max-width: 1180px; padding-top: 1.5rem; }
+h1, h2, h3, .serif { font-family: 'Lora', Georgia, serif; color: var(--ink); }
+
+/* header */
+.lg-header { display: flex; align-items: center; justify-content: center; gap: 2.5rem; margin-bottom: 1.5rem; }
+.lg-header-text { text-align: center; }
+p.lg-title { font-family: 'Lora', Georgia, serif !important; font-size: 3.2rem !important; font-weight: 700; margin: 0 !important; line-height: 1.15; color: var(--ink); }
+p.lg-sub { color: var(--muted); font-size: 0.88rem !important; max-width: 520px; margin: 0.3rem auto 0.7rem !important; line-height: 1.45; }
+.lg-badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.72rem; margin: 0 0.15rem; }
+.lg-badge.dark { background: #5c6b62; color: #fff; }
+.lg-badge.light { background: var(--blue); color: var(--ink); }
+
+/* cards made from Streamlit containers */
+.st-key-askcard, .st-key-answercard, .st-key-alonecard {
+    border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+.st-key-askcard { background: var(--card); min-height: 340px; }
+.st-key-answercard {
+    background: linear-gradient(135deg, #cfd6cf 0%, var(--answer) 100%);
+    min-height: 340px; border-left: 4px solid #8fa197;
+}
+.st-key-answercard [data-testid="stMarkdownContainer"] p:not(.card-title):not(.card-note),
+.st-key-answercard [data-testid="stMarkdownContainer"] li {
+    font-family: 'Lora', Georgia, serif !important; font-size: 1.4rem !important; line-height: 1.5; color: var(--ink);
+}
+.st-key-answercard.lg-refused p { color: #6b4e2e; }
+.st-key-alonecard { background: var(--card); }
+p.card-title { font-family: 'Lora', Georgia, serif !important; font-size: 1.4rem !important; font-weight: 600; margin: 0 !important; color: var(--ink); }
+p.card-note { color: var(--muted); font-size: 0.75rem !important; margin: 0.1rem 0 0.6rem !important; font-family: 'Inter', sans-serif !important; }
+
+/* example question buttons */
+[class*="st-key-ex"], [class*="st-key-ex"] .stButton, .st-key-ask, .st-key-ask .stButton { width: 100%; }
+[class*="st-key-ex"] button {
+    background: var(--blue); color: var(--ink); border: none; border-radius: 6px;
+    text-align: left; justify-content: flex-start; width: 100%; font-size: 0.8rem;
+}
+[class*="st-key-ex"] button div, [class*="st-key-ex"] button p { text-align: left !important; justify-content: flex-start !important; width: 100%; }
+[class*="st-key-ex"] button:hover { background: #b4c7d6; color: var(--ink); }
+.st-key-ask button {
+    background: var(--dark); color: #fff; border: none; width: 100%; border-radius: 6px; font-weight: 600;
+}
+.st-key-ask button:hover { background: #1f2322; color: #fff; }
+.stTextInput input { background: #fff; border-radius: 6px; }
+.stTextInput label, .stCheckbox label p { font-size: 0.8rem; color: var(--ink); }
+
+/* chips under the answer */
+.chip { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.72rem; margin: 0.4rem 0.3rem 0 0; }
+.chip.stored { background: #5c6b62; color: #fff; }
+.chip.inferred { background: #a9bdcc; color: var(--ink); }
+.chip.refused { background: #d8c6a8; color: var(--ink); }
+
+/* evidence section */
+.ev-heading { display: flex; align-items: baseline; gap: 0.7rem; margin: 2rem 0 0.8rem; }
+.ev-heading .ev-title { font-family: 'Lora', Georgia, serif !important; font-size: 1.8rem !important; font-weight: 600 !important; margin: 0; padding: 0 !important; }
+.ev-heading span { color: var(--muted); font-size: 0.8rem; }
+.ev-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 1rem 1.1rem; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); height: 100%; margin-bottom: 1rem;
+}
+.ev-card h3 { font-family: 'Lora', Georgia, serif !important; font-size: 1.35rem !important; font-weight: 600 !important; margin: 0.4rem 0 0.5rem; padding: 0 !important; }
+.name-chip { display: inline-block; background: #c9d0c6; padding: 0.1rem 0.5rem; border-radius: 4px; font-size: 0.78rem; }
+.reasoner-box {
+    background: #dde3e3; border-left: 4px solid #7b8f9b; padding: 0.6rem 0.8rem;
+    border-radius: 4px; font-size: 0.88rem; margin-bottom: 0.4rem;
+}
+.small-note { color: var(--muted); font-size: 0.75rem; }
+
+div.lg-code {
+    background: var(--code); color: var(--code-text); border-radius: 6px; padding: 0.7rem 0.8rem;
+    font-size: 0.72rem; line-height: 1.55; word-break: break-word;
+    max-height: 300px; overflow-y: auto; margin: 0; font-family: Consolas, 'Courier New', monospace;
+}
+div.lg-code div { padding: 0.1rem 0; }
+div.lg-code .why { color: #9aa49e; font-style: italic; }
+div.lg-code .tag { color: #c8d4a8; }
+
+table.lg-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; margin-top: 0.6rem; }
+table.lg-table th { background: #6f7f76; color: #fff; text-align: left; padding: 0.35rem 0.6rem; font-weight: 500; }
+table.lg-table td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; }
+.table-scroll { max-height: 220px; overflow-y: auto; }
+
+/* the three fact cards with coloured headers */
+.fact-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06); }
+.fact-head { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 1rem; }
+.fact-head h3 { font-family: 'Lora', Georgia, serif !important; font-size: 1.2rem !important; font-weight: 600 !important; margin: 0; padding: 0 !important; color: inherit; }
+.fact-head .count { background: rgba(255, 255, 255, 0.85); color: var(--ink); border-radius: 999px; font-size: 0.7rem; padding: 0.05rem 0.5rem; }
+.fact-head.stored { background: #3e4a45; color: #fff; }
+.fact-head.inferred { background: #b9cde0; color: var(--ink); }
+.fact-head.sent { background: var(--sage); color: #fff; }
+.fact-body { padding: 0.6rem 0.9rem 0.9rem; }
+
+.lg-footer { text-align: center; color: var(--muted); font-size: 0.72rem; margin: 2rem 0 1rem; }
