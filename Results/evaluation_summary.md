@@ -1,9 +1,9 @@
-# Evaluation summary (Tasks 7 and 8)
+# Evaluation summary 
 
 Model: `openai/gpt-oss-120b` on Groq, temperature 0, the same in both settings.
 Marks were checked by the team (see `marked_by` in `cq_evaluation.csv`): Manha checked CQ1, 2, 3, 5, 6; Maira checked CQ7, 8, 10, 12, 13.
 
-## Task 7: accuracy of the multi-hop reasoner
+## Accuracy of the multi-hop reasoner
 
 **Method.** The reasoner (`RDF_Knowledge_Graph/reasoner.py`) loads only the explicitly stored
 triples and walks them with its own Python code. Its outputs are compared with GraphDB's
@@ -27,7 +27,7 @@ different-family path test uses a sample of 32 pairs (every 200th pair). All con
 logically inferred from stored facts; the reasoner makes no predictions.
 Example outputs with full paths: `Results/reasoner_examples.txt`.
 
-## Task 8: LLM only (A) vs. KG-grounded (B)
+## LLM only (A) vs. KG-grounded (B)
 
 Script: `app/evaluate_llm.py`. Expected answers come from the Iteration 1 SPARQL queries.
 Full answers: `Results/cq_evaluation.csv`; evidence and queries: `Results/cq_evidence.txt`.
